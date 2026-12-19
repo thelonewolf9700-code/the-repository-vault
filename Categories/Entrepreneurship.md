@@ -1,0 +1,14 @@
+---
+type: category
+---
+
+# Entrepreneurship
+
+## Notes
+- [[Use Your Unfair Advantage]]
+- [[The Starting Five Personality Types]]
+- [[7 Books That Raised My IQ vs EQ]]
+- [[13 Books for Overcoming Ambitious People's Problems]]
+- [[Project Quant]]
+- [[5 Hobbies with High Return on Investment]]
+- [[Five Things Successful People Never Do]]

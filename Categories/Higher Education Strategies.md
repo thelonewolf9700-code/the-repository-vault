@@ -1,0 +1,13 @@
+---
+type: category
+---
+
+Parent: [[Education]]
+
+# Higher Education Strategies
+
+## Notes
+- [[5 Signs a Student is Behind in Admissions]]
+- [[Ultimate Ivy League Guide™]]
+- [[Oxford University Note-Taking Guide]]
+- [[Best Extracurriculars for College Apps]]

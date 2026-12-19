@@ -1,0 +1,16 @@
+---
+type: category
+---
+
+Parent: [[Education]]
+
+# Education General
+
+## Notes
+- [[British Astronomy & Astrophysics Olympiad]]
+- [[Project Quant]]
+- [[10 Habits to Become Disgustingly Intelligent]]
+- [[5 Hobbies with High Return on Investment]]
+- [[10 Ways to Improve Cognitive Efficiency]]
+- [[Parenting Styles and Child Development]]
+- [[The Way I Used to Study vs. The Way I Actually Study Now]]

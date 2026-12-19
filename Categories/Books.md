@@ -1,0 +1,10 @@
+---
+type: category
+---
+
+# Books
+
+## Notes
+- [[13 Books for Overcoming Ambitious People's Problems]]
+- [[Notes on Maladaptation]]
+- [[7 Books for 7 Different Problems in Your Life]]

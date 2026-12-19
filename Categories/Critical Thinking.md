@@ -1,0 +1,13 @@
+---
+type: category
+---
+
+# Critical Thinking
+
+## Notes
+- [[6 Mental Models for Strategic Thinking]]
+- [[14 Signs of High Intelligence]]
+- [[Five Archetypes of Genius]]
+- [[Essays on Philosophy and Critical Thinking]]
+- [[10 Habits to Become Disgustingly Intelligent]]
+- [[10 Ways to Improve Cognitive Efficiency]]
