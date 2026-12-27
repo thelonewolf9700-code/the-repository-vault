@@ -14,3 +14,4 @@ type: category
 - [[Three Open Source AI Projects]]
 - [[20 Secret, Mind-Blowing Websites You Should Explore]]
 - [[11 Free Resources for Quantitative Finance Students]]
+- [[5 Websites That Feel So Illegal]]

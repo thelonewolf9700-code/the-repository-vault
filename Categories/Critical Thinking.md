@@ -15,3 +15,4 @@ type: category
 - [[Founder Thinking]]
 - [[The Highest Leverage Degree]]
 - [[10 Ways to Improve Your Fluid Reasoning]]
+- [[Ranking Fall Competitions by Your Actual Odds of Winning]]
