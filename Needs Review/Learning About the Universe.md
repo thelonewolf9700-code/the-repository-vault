@@ -5,7 +5,7 @@ author: "Harum | Astrophysicist"
 saved: 2026-12-27
 ---
 
-Categories: [[Education General]] [[Science]] [[Self-Improvement Strategies]] [[Personal Growth Strategies]]
+Categories: [[Education General]] [[Science]] [[Personal Growth Strategies]] [[Educational Strategies]]
 
 # Learning About the Universe
 

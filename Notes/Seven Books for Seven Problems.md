@@ -5,7 +5,7 @@ author: "Bryan Low"
 saved: 2026-12-27
 ---
 
-Categories: [[Books]] [[Decision Making]] [[Health]] [[Personal Growth Strategies]] [[Self-Improvement Strategies]] [[Communication and Intelligence]]
+Categories: [[Books]] [[Decision Making]] [[Health]] [[Personal Growth Strategies]] [[Communication and Intelligence]] [[Philosophical Insights]]
 
 # Seven Books for Seven Problems
 

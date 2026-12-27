@@ -5,7 +5,7 @@ author: "Daeglan"
 saved: 2026-12-27
 ---
 
-Categories: [[Cognitive Enhancement]] [[Self-Improvement Strategies]] [[Education General]]
+Categories: [[Cognitive Enhancement]] [[Education General]] [[Psychological Techniques]]
 
 # High Intellectual Activities
 

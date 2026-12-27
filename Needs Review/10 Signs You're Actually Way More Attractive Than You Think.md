@@ -5,7 +5,7 @@ author: "suraj patil"
 saved: 2026-11-30
 ---
 
-Categories: [[SelfImprovement General]] [[SocialSkills]] [[Self-Improvement Strategies]]
+Categories: [[SelfImprovement General]] [[SocialSkills]] [[Relationship Building]]
 
 # 10 Signs You're Actually Way More Attractive Than You Think
 

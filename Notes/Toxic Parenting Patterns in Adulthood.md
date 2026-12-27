@@ -5,7 +5,7 @@ author: "Marcel Lu | Content Strategy"
 saved: 2026-12-27
 ---
 
-Categories: [[Parenting Styles]] [[Psychological Insights General]] [[Self-Reflection and Advice]] [[Self-Improvement Strategies]]
+Categories: [[Parenting Styles]] [[Psychological Insights General]] [[Self-Reflection and Advice]] [[Relationship Building]]
 
 # Toxic Parenting Patterns in Adulthood
 

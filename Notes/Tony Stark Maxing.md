@@ -5,7 +5,7 @@ author: "Brent"
 saved: 2026-11-30
 ---
 
-Categories: [[SelfImprovement General]] [[Skills and Hobbies]] [[Self-Improvement Strategies]]
+Categories: [[SelfImprovement General]] [[Skills and Hobbies]] [[Entrepreneurial Mindset]]
 
 # Tony Stark Maxing
 

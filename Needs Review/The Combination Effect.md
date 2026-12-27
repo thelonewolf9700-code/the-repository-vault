@@ -5,7 +5,7 @@ author: "Nihal"
 saved: 2026-12-27
 ---
 
-Categories: [[Books]] [[Self-Improvement Strategies]] [[Success and Resilience]] [[Motivation]] [[Productivity General]] [[Habits for Success]] [[Personal Growth Strategies]]
+Categories: [[Books]] [[Success and Resilience]] [[Motivation]] [[Productivity General]] [[Habits for Success]] [[Personal Growth Strategies]] [[Personal Transformation]]
 
 # The Combination Effect
 

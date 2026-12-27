@@ -5,7 +5,7 @@ author: "Passionate Income"
 saved: 2026-12-27
 ---
 
-Categories: [[Discipline Techniques]] [[Self-Improvement Strategies]] [[Personal Growth Strategies]] [[Habits for Success]] [[Mindfulness and Awareness]] [[Self-Reflection and Advice]]
+Categories: [[Discipline Techniques]] [[Personal Growth Strategies]] [[Habits for Success]] [[Mindfulness and Awareness]] [[Self-Reflection and Advice]] [[Mental Discipline]]
 
 # Small Commitments for Discipline
 

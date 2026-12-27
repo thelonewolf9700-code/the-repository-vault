@@ -5,7 +5,7 @@ author: "Ella | Level Up 🌱"
 saved: 2026-12-27
 ---
 
-Categories: [[Habits for Success]] [[Self-Improvement Strategies]] [[Personal Growth Strategies]] [[Motivation]] [[Productivity Practices]] [[Communication and Connection]]
+Categories: [[Habits for Success]] [[Personal Growth Strategies]] [[Motivation]] [[Productivity Practices]] [[Communication and Connection]] [[Mental Discipline]]
 
 # Early Morning & Nightly Discipline
 

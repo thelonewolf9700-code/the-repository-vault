@@ -5,7 +5,7 @@ author: "The Golden Truths"
 saved: 2026-12-27
 ---
 
-Categories: [[Self-Improvement Strategies]] [[Communication and Connection]] [[Psychological Insights General]] [[Habits for Success]] [[Personal Growth Strategies]] [[Success and Resilience]]
+Categories: [[Communication and Connection]] [[Psychological Insights General]] [[Habits for Success]] [[Personal Growth Strategies]] [[Success and Resilience]] [[Mental Discipline]]
 
 # Rewire Bundle for Success
 

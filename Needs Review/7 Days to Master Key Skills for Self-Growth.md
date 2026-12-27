@@ -5,7 +5,7 @@ author: "Nick | Study • Habits • Self Growth"
 saved: 2026-12-27
 ---
 
-Categories: [[Self-Improvement Strategies]] [[Communication]] [[Psychological Insights General]] [[Habits for Success]] [[Personal Growth Strategies]]
+Categories: [[Communication]] [[Psychological Insights General]] [[Habits for Success]] [[Personal Growth Strategies]] [[Educational Strategies]] [[Mental Discipline]]
 
 # 7 Days to Master Key Skills for Self-Growth
 

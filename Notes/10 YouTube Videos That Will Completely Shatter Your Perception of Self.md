@@ -5,7 +5,7 @@ author: "Sim | Broke Traveler 🧳"
 saved: 2026-12-27
 ---
 
-Categories: [[Self-Improvement Strategies]] [[Personal Growth Strategies]] [[Psychological Insights General]] [[Motivation]] [[Self-Reflection and Advice]] [[Success and Resilience]]
+Categories: [[Personal Growth Strategies]] [[Psychological Insights General]] [[Motivation]] [[Self-Reflection and Advice]] [[Success and Resilience]] [[Philosophical Insights]]
 
 # 10 YouTube Videos That Will Completely Shatter Your Perception of Self
 

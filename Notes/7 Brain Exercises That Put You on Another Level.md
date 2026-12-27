@@ -5,7 +5,7 @@ author: "Personal Development Coach"
 saved: 2026-12-27
 ---
 
-Categories: [[Cognitive Enhancement]] [[Self-Improvement Strategies]] [[Mental Training]]
+Categories: [[Cognitive Enhancement]] [[Mental Training]] [[Mental Discipline]]
 
 # 7 Brain Exercises That Put You on Another Level
 

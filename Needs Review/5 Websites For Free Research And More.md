@@ -5,7 +5,7 @@ author: "Aleksa Spasic | AI SaaS Founder & Content Creator"
 saved: 2026-12-27
 ---
 
-Categories: [[AI]] [[AI Tips]] [[Education General]] [[Productivity General]] [[Self-Improvement Strategies]] [[Specialized Knowledge]]
+Categories: [[AI]] [[AI Tips]] [[Education General]] [[Productivity General]] [[Specialized Knowledge]] [[Educational Strategies]]
 
 # 5 Websites For Free Research And More
 

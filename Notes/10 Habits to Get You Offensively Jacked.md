@@ -5,7 +5,7 @@ author: "Alex Matusica | Tall Fitness"
 saved: 2026-12-27
 ---
 
-Categories: [[Self-Improvement Strategies]] [[Habits for Success]] [[Personal Growth Strategies]] [[Psychological Insights General]] [[Communication and Intelligence]]
+Categories: [[Habits for Success]] [[Personal Growth Strategies]] [[Psychological Insights General]] [[Communication and Intelligence]] [[Mental Discipline]]
 
 # 10 Habits to Get You Offensively Jacked
 

@@ -5,7 +5,7 @@ author: "The Mass Mission | Richard Pettle"
 saved: 2026-12-27
 ---
 
-Categories: [[Books]] [[Philosophy]] [[Self-Improvement Strategies]] [[Motivation]]
+Categories: [[Books]] [[Philosophy]] [[Motivation]] [[Philosophical Insights]]
 
 # 7 Life Lessons Learned from 'The Odyssey'
 

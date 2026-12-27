@@ -5,7 +5,7 @@ author: "Shelley B. 🌻 Dating Coach for Men"
 saved: 2026-12-27
 ---
 
-Categories: [[Dating]] [[Safety]] [[Self-Improvement Strategies]]
+Categories: [[Dating]] [[Safety]] [[Relationship Building]]
 
 # 20 Things Women Wish Men Understood About Dating
 

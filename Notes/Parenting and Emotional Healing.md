@@ -5,7 +5,7 @@ author: "Tomiwa Bankole"
 saved: 2026-12-27
 ---
 
-Categories: [[Parenting Styles]] [[Self-Reflection and Relationships]] [[Self-Improvement Strategies]]
+Categories: [[Parenting Styles]] [[Self-Reflection and Relationships]] [[Relationship Building]]
 
 # Parenting and Emotional Healing
 

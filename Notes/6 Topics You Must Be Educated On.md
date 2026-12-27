@@ -5,7 +5,7 @@ author: "Awa"
 saved: 2026-12-27
 ---
 
-Categories: [[Education General]] [[Self-Improvement Strategies]] [[Psychological Insights General]] [[Critical Thinking]]
+Categories: [[Education General]] [[Psychological Insights General]] [[Critical Thinking]] [[Educational Strategies]]
 
 # 6 Topics You Must Be Educated On
 

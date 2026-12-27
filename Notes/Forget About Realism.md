@@ -5,7 +5,7 @@ author: "Hayden Chu"
 saved: 2026-12-27
 ---
 
-Categories: [[Self-Improvement Strategies]] [[Motivation]] [[Psychological Insights General]]
+Categories: [[Motivation]] [[Psychological Insights General]] [[Philosophical Insights]]
 
 # Forget About Realism
 

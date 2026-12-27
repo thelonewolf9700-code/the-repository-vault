@@ -5,7 +5,7 @@ author: "Russ"
 saved: 2026-12-27
 ---
 
-Categories: [[Philosophy]] [[Self-Improvement Strategies]] [[Personal Growth Strategies]]
+Categories: [[Philosophy]] [[Personal Growth Strategies]] [[Philosophical Insights]]
 
 # Philosophies to Study
 

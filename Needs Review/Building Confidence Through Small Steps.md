@@ -5,7 +5,7 @@ author: "Business | Motivation | Life Hacks"
 saved: 2026-12-27
 ---
 
-Categories: [[Confidence Building]] [[Personal Growth Strategies]] [[Motivation]] [[Self-Improvement Strategies]] [[Self-Reflection and Advice]] [[Communication and Connection]]
+Categories: [[Confidence Building]] [[Personal Growth Strategies]] [[Motivation]] [[Self-Reflection and Advice]] [[Communication and Connection]] [[Mental Discipline]]
 
 # Building Confidence Through Small Steps
 

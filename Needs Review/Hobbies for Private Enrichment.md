@@ -5,7 +5,7 @@ author: "Mindset • Psychology • Luxury 🕊️"
 saved: 2026-12-27
 ---
 
-Categories: [[Hobbies and Skills]] [[Personal Growth Strategies]] [[Self-Improvement Strategies]] [[Self-Reflection and Advice]] [[Communication and Connection]] [[Psychological Insights General]]
+Categories: [[Hobbies and Skills]] [[Personal Growth Strategies]] [[Self-Reflection and Advice]] [[Communication and Connection]] [[Psychological Insights General]] [[Personal Transformation]] [[Creativity Boosters]]
 
 # Hobbies for Private Enrichment
 

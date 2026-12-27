@@ -5,7 +5,7 @@ author: "Ultimate Ivy League Guide™"
 saved: 2026-12-27
 ---
 
-Categories: [[Education General]] [[PlacementPreparation]] [[Productivity Practices]] [[Self-Improvement Strategies]]
+Categories: [[Education General]] [[PlacementPreparation]] [[Productivity Practices]] [[Educational Strategies]]
 
 # DSAT Study Tips
 

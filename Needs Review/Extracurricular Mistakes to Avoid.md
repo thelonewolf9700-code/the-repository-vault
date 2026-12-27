@@ -5,7 +5,7 @@ author: "Chancen | Top University Mentor"
 saved: 2026-12-27
 ---
 
-Categories: [[Higher Education Strategies]] [[Self-Improvement Strategies]] [[Personal Growth Strategies]] [[Success and Resilience]] [[Strategy And Techniques]] [[Education General]]
+Categories: [[Higher Education Strategies]] [[Personal Growth Strategies]] [[Success and Resilience]] [[Strategy And Techniques]] [[Education General]] [[Educational Strategies]]
 
 # Extracurricular Mistakes to Avoid
 

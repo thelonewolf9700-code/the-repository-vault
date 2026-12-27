@@ -5,7 +5,7 @@ author: "Aesthetics | Glowup | Fashion"
 saved: 2026-12-27
 ---
 
-Categories: [[Self-Improvement Strategies]] [[Personal Growth Strategies]] [[Habits for Success]] [[Communication and Connection]] [[Health]] [[Productivity Practices]]
+Categories: [[Personal Growth Strategies]] [[Habits for Success]] [[Communication and Connection]] [[Health]] [[Productivity Practices]] [[Personal Transformation]]
 
 # The Glowup Blueprint
 

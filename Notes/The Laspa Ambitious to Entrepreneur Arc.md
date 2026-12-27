@@ -5,7 +5,7 @@ author: "Martin Wang | Content Strategy 📈"
 saved: 2026-12-27
 ---
 
-Categories: [[Entrepreneurship]] [[Neuroscience and Psychology]] [[Self-Improvement Strategies]] [[Personal Growth Strategies]]
+Categories: [[Entrepreneurship]] [[Neuroscience and Psychology]] [[Personal Growth Strategies]] [[Entrepreneurial Mindset]]
 
 # The Laspa Ambitious to Entrepreneur Arc
 

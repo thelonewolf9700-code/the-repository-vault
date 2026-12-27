@@ -5,7 +5,7 @@ author: "Noah-Andre’ Terry"
 saved: 2026-12-27
 ---
 
-Categories: [[Productivity Practices]] [[Self-Improvement Strategies]] [[Psychological Insights General]] [[Habits for Success]]
+Categories: [[Productivity Practices]] [[Psychological Insights General]] [[Habits for Success]] [[Psychological Techniques]]
 
 # 10 YouTube Videos to Watch Instead of Brainrot
 

@@ -5,7 +5,7 @@ author: "Kendall Pederson"
 saved: 2026-12-27
 ---
 
-Categories: [[Habits for Success]] [[Productivity Practices]] [[Strategies and Techniques]] [[Self-Improvement Strategies]]
+Categories: [[Habits for Success]] [[Productivity Practices]] [[Strategies and Techniques]] [[Educational Strategies]]
 
 # Master Any Skill Faster Than Everyone Else
 

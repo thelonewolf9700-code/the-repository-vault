@@ -5,7 +5,7 @@ author: "Made in Sales | Sales Psychology"
 saved: 2026-12-27
 ---
 
-Categories: [[Education General]] [[Philosophy]] [[Critical Thinking]] [[Self-Improvement Strategies]] [[Communication and Intelligence]] [[Psychological Insights General]]
+Categories: [[Education General]] [[Philosophy]] [[Critical Thinking]] [[Communication and Intelligence]] [[Psychological Insights General]] [[Educational Strategies]]
 
 # Becoming Dangerously Educated
 

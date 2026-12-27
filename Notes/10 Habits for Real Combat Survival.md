@@ -5,7 +5,7 @@ author: "Kendall Pederson"
 saved: 2026-12-27
 ---
 
-Categories: [[Self-Improvement Strategies]] [[Habits for Success]] [[Mental Training]] [[Combat Techniques]]
+Categories: [[Habits for Success]] [[Mental Training]] [[Combat Techniques]] [[Mental Discipline]]
 
 # 10 Habits for Real Combat Survival
 

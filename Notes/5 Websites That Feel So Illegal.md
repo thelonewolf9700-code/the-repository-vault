@@ -5,7 +5,7 @@ author: "Aleksa Spasic | AI SaaS Founder & Content Creator"
 saved: 2026-12-27
 ---
 
-Categories: [[AI]] [[AI Tips]] [[Technology]] [[Quick Learning Techniques]] [[Self-Improvement Strategies]] [[Entrepreneurship]]
+Categories: [[AI]] [[AI Tips]] [[Technology]] [[Quick Learning Techniques]] [[Entrepreneurship]] [[Self-Improvement Strategies General]]
 
 # 5 Websites That Feel So Illegal
 

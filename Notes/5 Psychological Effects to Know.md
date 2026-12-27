@@ -5,7 +5,7 @@ author: "The Princeton Review"
 saved: 2026-12-27
 ---
 
-Categories: [[Education General]] [[Self-Reflection and Advice]] [[Self-Improvement Strategies]]
+Categories: [[Education General]] [[Self-Reflection and Advice]] [[Psychological Techniques]]
 
 # 5 Psychological Effects to Know
 

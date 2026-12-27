@@ -5,7 +5,7 @@ author: "McCall Jones | Charisma for Entrepreneurs"
 saved: 2026-12-27
 ---
 
-Categories: [[Communication]] [[Entrepreneurship]] [[Self-Improvement Strategies]] [[SocialSkills]]
+Categories: [[Communication]] [[Entrepreneurship]] [[SocialSkills]] [[Philosophical Insights]]
 
 # Charisma Styles for Humor
 

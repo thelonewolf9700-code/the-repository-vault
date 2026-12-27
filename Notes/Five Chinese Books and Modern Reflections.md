@@ -5,7 +5,7 @@ author: "Steel People"
 saved: 2026-12-27
 ---
 
-Categories: [[Books]] [[Philosophy]] [[Self-Improvement Strategies]] [[Self-Reflection and Advice]] [[Personal Growth Strategies]] [[Habits for Success]]
+Categories: [[Books]] [[Philosophy]] [[Self-Reflection and Advice]] [[Personal Growth Strategies]] [[Habits for Success]] [[Philosophical Insights]]
 
 # Five Chinese Books and Modern Reflections
 

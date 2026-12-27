@@ -5,7 +5,7 @@ author: "disney | movies | memes"
 saved: 2026-12-27
 ---
 
-Categories: [[Entertainment]] [[Cognitive Enhancement]] [[Psychological Insights General]] [[Self-Improvement Strategies]] [[Self-Reflection and Advice]]
+Categories: [[Entertainment]] [[Cognitive Enhancement]] [[Psychological Insights General]] [[Self-Reflection and Advice]] [[Self-Improvement Strategies General]]
 
 # Mascot Horror Trend
 

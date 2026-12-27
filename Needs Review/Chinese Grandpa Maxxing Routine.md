@@ -5,7 +5,7 @@ author: "Ezra Turnbull"
 saved: 2026-12-27
 ---
 
-Categories: [[Health]] [[Exercise]] [[Calisthenics]] [[Self-Improvement Strategies]]
+Categories: [[Health]] [[Exercise]] [[Calisthenics]] [[Mental Discipline]]
 
 # Chinese Grandpa Maxxing Routine
 

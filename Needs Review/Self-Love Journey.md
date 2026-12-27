@@ -5,7 +5,7 @@ author: "QuestionsOvrQuestions"
 saved: 2026-11-30
 ---
 
-Categories: [[Self-Reflection and Relationships]] [[Self-Improvement Strategies]]
+Categories: [[Self-Reflection and Relationships]] [[Personal Transformation]]
 
 # Self-Love Journey
 

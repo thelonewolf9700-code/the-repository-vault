@@ -5,7 +5,7 @@ author: "lugo.sebastian"
 saved: 2026-12-27
 ---
 
-Categories: [[Philosophy]] [[Education General]] [[Self-Improvement Strategies]] [[Critical Thinking]] [[Neuroscience and Psychology]]
+Categories: [[Philosophy]] [[Education General]] [[Critical Thinking]] [[Neuroscience and Psychology]] [[Philosophical Insights]]
 
 # Most Forbidden Subjects to Learn
 

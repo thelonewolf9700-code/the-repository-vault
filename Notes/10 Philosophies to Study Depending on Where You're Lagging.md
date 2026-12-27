@@ -5,7 +5,7 @@ author: "Ramon Antonio S. Bonoan"
 saved: 2026-12-19
 ---
 
-Categories: [[Philosophy]] [[SelfImprovement General]] [[Self-Improvement Strategies]]
+Categories: [[Philosophy]] [[SelfImprovement General]] [[Philosophical Insights]]
 
 # 10 Philosophies to Study Depending on Where You're Lagging
 

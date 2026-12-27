@@ -5,7 +5,7 @@ author: "Jeremy A"
 saved: 2026-12-27
 ---
 
-Categories: [[Behavioral Tactics]] [[Cognitive Enhancement]] [[Productivity Practices]] [[Psychological Insights General]] [[Self-Improvement Strategies]] [[Self-Reflection and Advice]]
+Categories: [[Behavioral Tactics]] [[Cognitive Enhancement]] [[Productivity Practices]] [[Psychological Insights General]] [[Self-Reflection and Advice]] [[Psychological Techniques]]
 
 # Stop Doomscrolling
 

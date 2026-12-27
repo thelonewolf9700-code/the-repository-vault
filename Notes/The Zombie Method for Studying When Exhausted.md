@@ -5,7 +5,7 @@ author: "Gavin Yarbrough | Pre-Dental Mentor + Study Tips"
 saved: 2026-12-27
 ---
 
-Categories: [[Self-Improvement Strategies]] [[Education General]] [[Psychological Insights General]] [[Habits for Success]] [[Discipline Techniques]]
+Categories: [[Education General]] [[Psychological Insights General]] [[Habits for Success]] [[Discipline Techniques]] [[Mental Discipline]]
 
 # The Zombie Method for Studying When Exhausted
 

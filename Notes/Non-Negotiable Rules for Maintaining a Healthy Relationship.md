@@ -5,7 +5,7 @@ author: "Ben Mills"
 saved: 2026-12-27
 ---
 
-Categories: [[Relationship Psychology]] [[Self-Improvement Strategies]] [[Habits for Success]]
+Categories: [[Relationship Psychology]] [[Habits for Success]] [[Relationship Building]]
 
 # Non-Negotiable Rules for Maintaining a Healthy Relationship
 

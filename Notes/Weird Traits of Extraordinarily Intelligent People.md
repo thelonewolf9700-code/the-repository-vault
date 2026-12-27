@@ -5,7 +5,7 @@ author: "wendy studies"
 saved: 2026-12-27
 ---
 
-Categories: [[Cognitive Enhancement]] [[Critical Thinking]] [[Neuroscience and Psychology]] [[Self-Improvement Strategies]] [[Self-Reflection and Advice]]
+Categories: [[Cognitive Enhancement]] [[Critical Thinking]] [[Neuroscience and Psychology]] [[Self-Reflection and Advice]] [[Philosophical Insights]]
 
 # Weird Traits of Extraordinarily Intelligent People
 

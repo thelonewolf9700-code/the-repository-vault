@@ -5,7 +5,7 @@ author: "Darren Faul | Fitness Coach"
 saved: 2026-12-27
 ---
 
-Categories: [[Exercise]] [[Self-Improvement Strategies]] [[Success and Resilience]] [[Habits for Success]] [[Discipline Techniques]]
+Categories: [[Exercise]] [[Success and Resilience]] [[Habits for Success]] [[Discipline Techniques]] [[Personal Transformation]]
 
 # How to Become a Weapon
 

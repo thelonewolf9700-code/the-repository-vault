@@ -5,7 +5,7 @@ author: "found_focused"
 saved: 2026-12-27
 ---
 
-Categories: [[Critical Thinking]] [[Mental Training]] [[Productivity Practices]] [[Self-Improvement Strategies]]
+Categories: [[Critical Thinking]] [[Mental Training]] [[Productivity Practices]] [[Educational Strategies]]
 
 # How to Improve Your Deductive Reasoning
 

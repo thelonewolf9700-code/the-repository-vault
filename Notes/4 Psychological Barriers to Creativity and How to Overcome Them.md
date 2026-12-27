@@ -5,7 +5,7 @@ author: "Daymian Mejia | CineLab"
 saved: 2026-12-27
 ---
 
-Categories: [[Psychological Insights General]] [[Self-Improvement Strategies]] [[Productivity Practices]] [[Mindfulness and Awareness]]
+Categories: [[Psychological Insights General]] [[Productivity Practices]] [[Mindfulness and Awareness]] [[Creativity Boosters]]
 
 # 4 Psychological Barriers to Creativity and How to Overcome Them
 

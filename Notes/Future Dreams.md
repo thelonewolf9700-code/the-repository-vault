@@ -5,7 +5,7 @@ author: "Ethan Franzen"
 saved: 2026-12-27
 ---
 
-Categories: [[Self-Improvement Strategies]] [[Psychological Insights General]] [[Personal Growth Strategies]] [[Relationship Psychology]]
+Categories: [[Psychological Insights General]] [[Personal Growth Strategies]] [[Relationship Psychology]] [[Personal Transformation]]
 
 # Future Dreams
 

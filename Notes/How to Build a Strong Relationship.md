@@ -5,7 +5,7 @@ author: "Carlos | Husband & Father"
 saved: 2026-12-27
 ---
 
-Categories: [[Relationship Psychology]] [[Habits for Success]] [[Self-Improvement Strategies]]
+Categories: [[Relationship Psychology]] [[Habits for Success]] [[Relationship Building]]
 
 # How to Build a Strong Relationship
 

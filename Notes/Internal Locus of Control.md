@@ -5,7 +5,7 @@ author: "Daeglan"
 saved: 2026-11-30
 ---
 
-Categories: [[Strategies and Techniques]] [[Communication and Intelligence]] [[Self-Improvement Strategies]]
+Categories: [[Strategies and Techniques]] [[Communication and Intelligence]] [[Psychological Techniques]]
 
 # Internal Locus of Control
 

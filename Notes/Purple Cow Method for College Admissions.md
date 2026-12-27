@@ -5,7 +5,7 @@ author: "Ultimate Ivy League Guide™"
 saved: 2026-12-27
 ---
 
-Categories: [[Higher Education Strategies]] [[Self-Improvement Strategies]] [[Strategies and Techniques]]
+Categories: [[Higher Education Strategies]] [[Strategies and Techniques]] [[Educational Strategies]]
 
 # Purple Cow Method for College Admissions
 

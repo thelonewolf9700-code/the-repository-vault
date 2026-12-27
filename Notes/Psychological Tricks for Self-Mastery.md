@@ -5,7 +5,7 @@ author: "Passionate Income"
 saved: 2026-12-27
 ---
 
-Categories: [[Psychological Insights General]] [[Self-Improvement Strategies]] [[Self-Reflection and Advice]] [[Communication and Intelligence]] [[Behavioral Tactics]] [[Personal Growth Strategies]]
+Categories: [[Psychological Insights General]] [[Self-Reflection and Advice]] [[Communication and Intelligence]] [[Behavioral Tactics]] [[Personal Growth Strategies]] [[Psychological Techniques]]
 
 # Psychological Tricks for Self-Mastery
 

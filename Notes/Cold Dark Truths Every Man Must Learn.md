@@ -5,7 +5,7 @@ author: "Ben Mills"
 saved: 2026-12-27
 ---
 
-Categories: [[Self-Improvement Strategies]] [[Psychological Insights General]] [[Habits for Success]]
+Categories: [[Psychological Insights General]] [[Habits for Success]] [[Philosophical Insights]]
 
 # Cold Dark Truths Every Man Must Learn
 

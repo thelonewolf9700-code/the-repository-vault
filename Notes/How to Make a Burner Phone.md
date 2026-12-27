@@ -5,7 +5,7 @@ author: "Technology Brief"
 saved: 2026-12-27
 ---
 
-Categories: [[Technology]] [[Self-Improvement Strategies]] [[Communication and Connection]] [[Habits for Success]]
+Categories: [[Technology]] [[Communication and Connection]] [[Habits for Success]] [[Self-Improvement Strategies General]]
 
 # How to Make a Burner Phone
 

@@ -5,7 +5,7 @@ author: "Adriana | Self Improvement"
 saved: 2026-12-27
 ---
 
-Categories: [[Cognitive Enhancement]] [[Self-Improvement Strategies]]
+Categories: [[Cognitive Enhancement]] [[Psychological Techniques]]
 
 # High Intelligence Traits
 

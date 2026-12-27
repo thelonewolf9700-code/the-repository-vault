@@ -5,7 +5,7 @@ author: "Adriana | Self Improvement"
 saved: 2026-12-27
 ---
 
-Categories: [[Cognitive Enhancement]] [[Self-Improvement Strategies]] [[Memory Techniques]]
+Categories: [[Cognitive Enhancement]] [[Memory Techniques]] [[Mental Discipline]]
 
 # A Trick for Improving Memory
 

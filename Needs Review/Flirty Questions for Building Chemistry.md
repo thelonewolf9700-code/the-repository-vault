@@ -5,7 +5,7 @@ author: "PrimeAdvice | For Men"
 saved: 2026-12-27
 ---
 
-Categories: [[Dating]] [[Self-Improvement Strategies]]
+Categories: [[Dating]] [[Relationship Building]]
 
 # Flirty Questions for Building Chemistry
 
