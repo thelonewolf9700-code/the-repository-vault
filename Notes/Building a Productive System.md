@@ -5,7 +5,7 @@ author: "Chancen | Premed + Life Mentor"
 saved: 2026-12-27
 ---
 
-Categories: [[Habits and Discipline]] [[Productivity General]] [[Entrepreneurship]] [[Cognitive Enhancement]] [[Health]]
+Categories: [[Productivity General]] [[Entrepreneurship]] [[Cognitive Enhancement]] [[Health]] [[Productivity Practices]]
 
 # Building a Productive System
 

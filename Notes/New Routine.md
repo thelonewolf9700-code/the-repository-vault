@@ -5,7 +5,7 @@ author: "CJ Gomes | Brown Chud"
 saved: 2026-12-27
 ---
 
-Categories: [[Habits and Discipline]] [[Self-Improvement Strategies]] [[Motivation]]
+Categories: [[Self-Improvement Strategies]] [[Motivation]] [[Habits for Success]]
 
 # New Routine
 

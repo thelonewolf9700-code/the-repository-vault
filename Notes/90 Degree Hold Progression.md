@@ -5,7 +5,7 @@ author: "Sho Davies"
 saved: 2026-11-30
 ---
 
-Categories: [[Exercise]] [[Calisthenics]] [[Habits and Discipline]]
+Categories: [[Exercise]] [[Calisthenics]] [[Habits for Success]] [[Discipline Techniques]]
 
 # 90 Degree Hold Progression
 

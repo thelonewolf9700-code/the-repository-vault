@@ -5,7 +5,7 @@ author: "Holistic Psychology | Development | Neuroplasticity"
 saved: 2026-11-29
 ---
 
-Categories: [[Habits and Discipline]] [[Neuroscience and Psychology]]
+Categories: [[Neuroscience and Psychology]] [[Discipline Techniques]]
 
 # Self-Discipline and Nervous System
 

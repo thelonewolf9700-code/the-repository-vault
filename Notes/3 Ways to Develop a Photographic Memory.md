@@ -5,7 +5,7 @@ author: "Prayag Rakholia"
 saved: 2026-11-30
 ---
 
-Categories: [[Habits and Discipline]] [[Practical Skills]] [[Neuroscience and Psychology]]
+Categories: [[Practical Skills]] [[Neuroscience and Psychology]] [[Mental Training]]
 
 # 3 Ways to Develop a Photographic Memory
 

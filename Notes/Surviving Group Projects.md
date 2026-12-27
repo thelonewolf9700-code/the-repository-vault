@@ -5,7 +5,7 @@ author: "Academic Burnout Society"
 saved: 2026-12-19
 ---
 
-Categories: [[Communication and Connection]] [[Habits and Discipline]] [[Practical Skills]] [[Skills and Hobbies]]
+Categories: [[Communication and Connection]] [[Practical Skills]] [[Skills and Hobbies]] [[Productivity Practices]]
 
 # Surviving Group Projects
 

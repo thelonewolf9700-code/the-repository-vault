@@ -5,7 +5,7 @@ author: "wendy studies"
 saved: 2026-12-19
 ---
 
-Categories: [[Education General]] [[Habits and Discipline]] [[Skills and Hobbies]] [[Entrepreneurship]] [[SocialSkills]] [[Quick Learning Techniques]]
+Categories: [[Education General]] [[Skills and Hobbies]] [[Entrepreneurship]] [[SocialSkills]] [[Quick Learning Techniques]] [[Hobbies and Skills]]
 
 # 5 Hobbies with High Return on Investment
 

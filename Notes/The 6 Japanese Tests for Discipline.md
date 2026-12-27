@@ -5,7 +5,7 @@ author: "Dan Owen"
 saved: 2026-12-27
 ---
 
-Categories: [[Habits and Discipline]] [[Self-Improvement Strategies]] [[Philosophy]] [[Self-Reflection and Advice]]
+Categories: [[Self-Improvement Strategies]] [[Philosophy]] [[Self-Reflection and Advice]] [[Discipline Techniques]]
 
 # The 6 Japanese Tests for Discipline
 

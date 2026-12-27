@@ -5,7 +5,7 @@ author: "Daeglan"
 saved: 2026-11-30
 ---
 
-Categories: [[Philosophy]] [[Habits and Discipline]] [[Skills and Hobbies]]
+Categories: [[Philosophy]] [[Skills and Hobbies]] [[Habits for Success]]
 
 # 10 Ways to Guarantee Greatness Through Lightning McQueen Mentality
 

@@ -5,7 +5,7 @@ author: "Ramon Antonio S. Bonoan"
 saved: 2026-12-19
 ---
 
-Categories: [[Education General]] [[Math]] [[Mathematics]] [[Habits and Discipline]] [[Parenting Styles]] [[Entrepreneurship]]
+Categories: [[Education General]] [[Math]] [[Mathematics]] [[Parenting Styles]] [[Entrepreneurship]] [[Productivity Practices]]
 
 # Project Quant
 

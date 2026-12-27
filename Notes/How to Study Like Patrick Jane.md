@@ -5,7 +5,7 @@ author: "wendy studies"
 saved: 2026-11-30
 ---
 
-Categories: [[Habits and Discipline]] [[Practical Skills]] [[Strategies and Techniques]]
+Categories: [[Practical Skills]] [[Strategies and Techniques]] [[Productivity Practices]]
 
 # How to Study Like Patrick Jane
 

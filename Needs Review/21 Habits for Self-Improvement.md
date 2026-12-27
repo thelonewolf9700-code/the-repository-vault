@@ -5,7 +5,7 @@ author: "Noah Fleming | Business Growth Advisor"
 saved: 2026-11-30
 ---
 
-Categories: [[Habits and Discipline]] [[Strategies and Techniques]]
+Categories: [[Strategies and Techniques]] [[Habits for Success]] [[Personal Growth Strategies]]
 
 # 21 Habits for Self-Improvement
 

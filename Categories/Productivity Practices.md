@@ -1,0 +1,19 @@
+---
+type: category
+---
+
+Parent: [[Habits and Discipline]]
+
+# Productivity Practices
+
+## Notes
+- [[How to Study Like Patrick Jane]]
+- [[11 Things Every Student Should Save]]
+- [[Project Quant]]
+- [[The Way I Used to Study vs. The Way I Actually Study Now]]
+- [[Learning Anything in 20 Hours]]
+- [[11 Things Every Student Should Save (2)]]
+- [[Surviving Group Projects]]
+- [[Productivity Strategies]]
+- [[Building a Productive System]]
+- [[4 Psychological Barriers to Creativity and How to Overcome Them]]

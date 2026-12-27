@@ -5,7 +5,7 @@ author: "edwin.bigbrain"
 saved: 2026-12-27
 ---
 
-Categories: [[Habits and Discipline]] [[SelfImprovement General]] [[Education General]] [[Philosophy]] [[Religion]] [[Entrepreneurship]]
+Categories: [[SelfImprovement General]] [[Education General]] [[Philosophy]] [[Religion]] [[Entrepreneurship]] [[Hobbies and Skills]]
 
 # 5 Highest ROI Hobbies to Start in Your 20s
 

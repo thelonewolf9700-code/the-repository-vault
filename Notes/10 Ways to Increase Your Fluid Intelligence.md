@@ -5,7 +5,7 @@ author: "found_focused"
 saved: 2026-11-30
 ---
 
-Categories: [[Habits and Discipline]] [[Practical Skills]] [[Strategies and Techniques]] [[Communication and Intelligence]]
+Categories: [[Practical Skills]] [[Strategies and Techniques]] [[Communication and Intelligence]] [[Mental Training]]
 
 # 10 Ways to Increase Your Fluid Intelligence
 

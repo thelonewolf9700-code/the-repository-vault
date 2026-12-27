@@ -5,7 +5,7 @@ author: "Learn with sticky"
 saved: 2026-11-29
 ---
 
-Categories: [[Habits and Discipline]] [[Quick Learning Techniques]]
+Categories: [[Quick Learning Techniques]] [[Productivity Practices]]
 
 # Learning Anything in 20 Hours
 

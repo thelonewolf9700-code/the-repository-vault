@@ -5,7 +5,7 @@ author: "mindset | muay thai | metaphysics"
 saved: 2026-12-27
 ---
 
-Categories: [[Motivation]] [[SelfImprovement General]] [[Habits and Discipline]] [[Success and Resilience]]
+Categories: [[Motivation]] [[SelfImprovement General]] [[Success and Resilience]] [[Habits for Success]]
 
 # The Role of Work and Resilience in Achieving Success
 

@@ -5,7 +5,7 @@ author: "Thinkspire"
 saved: 2026-11-29
 ---
 
-Categories: [[Habits and Discipline]] [[Strategies and Techniques]]
+Categories: [[Strategies and Techniques]] [[Personal Growth Strategies]]
 
 # Lessons from Powerful Men
 

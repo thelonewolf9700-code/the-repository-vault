@@ -5,7 +5,7 @@ author: "Kendall Pederson"
 saved: 2026-11-30
 ---
 
-Categories: [[Habits and Discipline]] [[Strategies and Techniques]] [[Self-Reflection and Relationships]]
+Categories: [[Strategies and Techniques]] [[Self-Reflection and Relationships]] [[Habits for Success]]
 
 # 10 Habits to Become a Human Weapon
 

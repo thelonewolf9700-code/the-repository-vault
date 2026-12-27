@@ -5,7 +5,7 @@ author: "RAJ AND ROH"
 saved: 2026-11-30
 ---
 
-Categories: [[Exercise]] [[Habits and Discipline]]
+Categories: [[Exercise]] [[Mental Training]]
 
 # Every Mobility Fix You’ll Ever Need
 

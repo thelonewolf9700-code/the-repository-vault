@@ -5,7 +5,7 @@ author: "RAJ & ROH  |  Online Fitness Coach"
 saved: 2026-12-19
 ---
 
-Categories: [[Exercise]] [[Habits and Discipline]] [[Motivation]]
+Categories: [[Exercise]] [[Motivation]] [[Mental Training]]
 
 # Guide to Proper Form for Movements
 

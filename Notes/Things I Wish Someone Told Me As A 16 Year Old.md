@@ -5,7 +5,7 @@ author: "Jashan Kukreja"
 saved: 2026-11-30
 ---
 
-Categories: [[Habits and Discipline]] [[Skills and Hobbies]]
+Categories: [[Skills and Hobbies]] [[Personal Growth Strategies]]
 
 # Things I Wish Someone Told Me As A 16 Year Old
 

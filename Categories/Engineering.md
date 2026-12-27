@@ -25,3 +25,4 @@ type: category
 - [[Build a Cyberdeck to Learn Engineering]]
 - [[50 Passion Project Ideas for Aerospace Engineering]]
 - [[The Highest Leverage Degree]]
+- [[Specific Type of Engineering Student]]

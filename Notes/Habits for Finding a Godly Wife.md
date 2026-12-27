@@ -5,7 +5,7 @@ author: "Eugene Kang | Online Fitness Coach"
 saved: 2026-11-30
 ---
 
-Categories: [[Bible]] [[Habits and Discipline]] [[Self-Reflection and Advice]]
+Categories: [[Bible]] [[Self-Reflection and Advice]] [[Habits for Success]]
 
 # Habits for Finding a Godly Wife
 

@@ -5,7 +5,7 @@ author: "Francis"
 saved: 2026-12-09
 ---
 
-Categories: [[Communication]] [[SocialSkills]] [[Habits and Discipline]] [[Skills and Hobbies]]
+Categories: [[Communication]] [[SocialSkills]] [[Skills and Hobbies]] [[Personal Growth Strategies]]
 
 # How to Become More Interesting to Talk To
 

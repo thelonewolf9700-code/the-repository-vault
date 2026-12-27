@@ -5,7 +5,7 @@ author: "Stormii🌪️"
 saved: 2026-11-30
 ---
 
-Categories: [[SocialSkills]] [[Habits and Discipline]]
+Categories: [[SocialSkills]] [[Habits for Success]] [[Personal Growth Strategies]]
 
 # Small Habits That Will Make You a Kinder Person Part 3
 

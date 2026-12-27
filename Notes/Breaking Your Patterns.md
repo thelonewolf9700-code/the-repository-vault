@@ -5,7 +5,7 @@ author: "Daniel Bak | Men’s Coach"
 saved: 2026-11-30
 ---
 
-Categories: [[Habits and Discipline]] [[Strategies and Techniques]]
+Categories: [[Strategies and Techniques]] [[Habits for Success]]
 
 # Breaking Your Patterns
 

@@ -9,3 +9,4 @@
 - [[90 Degree Press Progression]]
 - [[Spartacus Push-Up Challenge]]
 - [[Guide to Proper Form for Movements]]
+- [[How to Become a Weapon]]

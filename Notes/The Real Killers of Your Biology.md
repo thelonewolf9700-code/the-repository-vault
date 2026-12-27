@@ -5,7 +5,7 @@ author: "Passionate Income"
 saved: 2026-12-09
 ---
 
-Categories: [[Health]] [[Habits and Discipline]] [[Psychological Insights General]]
+Categories: [[Health]] [[Psychological Insights General]] [[Mental Training]]
 
 # The Real Killers of Your Biology
 

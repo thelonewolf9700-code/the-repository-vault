@@ -5,7 +5,7 @@ author: "Your Piano Bestie"
 saved: 2026-11-30
 ---
 
-Categories: [[MusicTheory]] [[Habits and Discipline]] [[Practical Skills]]
+Categories: [[MusicTheory]] [[Practical Skills]] [[Hobbies and Skills]]
 
 # How to Play Popular Piano Exercises Correctly
 

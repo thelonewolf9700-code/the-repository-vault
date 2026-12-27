@@ -5,7 +5,7 @@ author: "Kolby Kirschner"
 saved: 2026-12-27
 ---
 
-Categories: [[Entrepreneurship]] [[Strategies and Techniques]] [[Critical Thinking]] [[Communication and Connection]] [[Habits and Discipline]]
+Categories: [[Entrepreneurship]] [[Strategies and Techniques]] [[Critical Thinking]] [[Communication and Connection]] [[Habits for Success]]
 
 # Founder Thinking
 

@@ -5,7 +5,7 @@ author: "Insider Physical Therapy"
 saved: 2026-11-29
 ---
 
-Categories: [[Exercise]] [[Science]] [[Habits and Discipline]]
+Categories: [[Exercise]] [[Science]] [[Habits for Success]]
 
 # Improving Sitting Posture and Pelvic Tilt
 

@@ -5,7 +5,7 @@ author: "Dhruv W"
 saved: 2026-11-29
 ---
 
-Categories: [[Habits and Discipline]] [[Strategies and Techniques]]
+Categories: [[Strategies and Techniques]] [[Productivity Practices]]
 
 # Productivity Strategies
 

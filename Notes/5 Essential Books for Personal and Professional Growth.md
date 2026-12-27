@@ -5,7 +5,7 @@ author: "Joseph Cunningham"
 saved: 2026-11-30
 ---
 
-Categories: [[Communication]] [[Habits and Discipline]] [[Specialized Knowledge]] [[Strategies and Techniques]] [[Self-Reflection and Advice]] [[Self-Reflection and Relationships]]
+Categories: [[Communication]] [[Specialized Knowledge]] [[Strategies and Techniques]] [[Self-Reflection and Advice]] [[Self-Reflection and Relationships]] [[Personal Growth Strategies]]
 
 # 5 Essential Books for Personal and Professional Growth
 

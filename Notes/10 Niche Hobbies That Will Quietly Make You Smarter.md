@@ -5,7 +5,7 @@ author: "Jarrod Feld | Automation Tools for Businesses"
 saved: 2026-11-30
 ---
 
-Categories: [[Habits and Discipline]] [[Practical Skills]] [[Skills and Hobbies]]
+Categories: [[Practical Skills]] [[Skills and Hobbies]] [[Hobbies and Skills]]
 
 # 10 Niche Hobbies That Will Quietly Make You Smarter
 

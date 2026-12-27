@@ -5,7 +5,7 @@ author: "Detailed"
 saved: 2026-11-30
 ---
 
-Categories: [[Habits and Discipline]] [[SelfImprovement General]] [[Skills and Hobbies]]
+Categories: [[SelfImprovement General]] [[Skills and Hobbies]] [[Habits for Success]]
 
 # 9 Life Skills the Military Teaches
 

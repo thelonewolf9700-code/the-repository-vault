@@ -5,7 +5,7 @@ author: "Masculine Mindset 🦍"
 saved: 2026-12-19
 ---
 
-Categories: [[Critical Thinking]] [[Habits and Discipline]] [[SelfImprovement General]] [[Cognitive Enhancement]]
+Categories: [[Critical Thinking]] [[SelfImprovement General]] [[Cognitive Enhancement]] [[Confidence Building]]
 
 # 14 Signs of High Intelligence
 

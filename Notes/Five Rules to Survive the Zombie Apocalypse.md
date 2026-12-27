@@ -5,7 +5,7 @@ author: "Yuvi Randhawa"
 saved: 2026-11-30
 ---
 
-Categories: [[Entertainment]] [[Habits and Discipline]] [[Skills and Hobbies]]
+Categories: [[Entertainment]] [[Skills and Hobbies]] [[Habits for Success]]
 
 # Five Rules to Survive the Zombie Apocalypse
 

@@ -5,7 +5,7 @@ author: "Leo Moco | Fitness Coach for Businessmen"
 saved: 2026-11-30
 ---
 
-Categories: [[Exercise]] [[Philosophy]] [[Habits and Discipline]] [[Strategies and Techniques]]
+Categories: [[Exercise]] [[Philosophy]] [[Strategies and Techniques]] [[Habits for Success]] [[Discipline Techniques]] [[Personal Growth Strategies]]
 
 # 10 Habits to Become More Like Bruce Wayne
 

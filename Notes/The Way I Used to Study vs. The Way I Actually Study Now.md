@@ -5,7 +5,7 @@ author: "Tom joris Vorselen - the study coach 🇳🇱/🇬🇧"
 saved: 2026-12-19
 ---
 
-Categories: [[Education General]] [[SelfImprovement General]] [[Habits and Discipline]]
+Categories: [[Education General]] [[SelfImprovement General]] [[Productivity Practices]]
 
 # The Way I Used to Study vs. The Way I Actually Study Now
 
