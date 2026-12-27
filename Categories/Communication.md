@@ -43,3 +43,4 @@ type: category
 - [[Behaviors That Make You More Attractive]]
 - [[6 Conversation Hacks]]
 - [[How To Become Dangerously Articulate]]
+- [[Charisma Styles for Humor]]

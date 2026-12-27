@@ -20,3 +20,4 @@ type: category
 - [[Building a Productive System]]
 - [[Toxic Behaviors of Successful CEOs]]
 - [[The Laspa Ambitious to Entrepreneur Arc]]
+- [[Charisma Styles for Humor]]

@@ -34,3 +34,4 @@ type: category
 - [[10 Hobbies You Can Learn in the Next Hour]]
 - [[Importance of Relationships Before Graduation]]
 - [[Social Experiments]]
+- [[Charisma Styles for Humor]]
