@@ -5,7 +5,7 @@ author: "Dan Owen"
 saved: 2026-11-30
 ---
 
-Categories: [[Habits and Discipline]] [[SelfImprovement General]] [[Psychological Insights]] [[Strategies and Techniques]]
+Categories: [[Habits and Discipline]] [[SelfImprovement General]] [[Strategies and Techniques]] [[Self-Improvement Strategies]]
 
 # The 6 Spartan Tests for Self-Improvement
 

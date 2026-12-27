@@ -5,7 +5,7 @@ author: "Awa"
 saved: 2026-12-19
 ---
 
-Categories: [[Communication]] [[SocialSkills]] [[Psychological Insights]] [[Attraction and Psychology]]
+Categories: [[Communication]] [[SocialSkills]] [[Attraction and Psychology]] [[Behavioral Tactics]]
 
 # Behaviors That Make You More Attractive
 

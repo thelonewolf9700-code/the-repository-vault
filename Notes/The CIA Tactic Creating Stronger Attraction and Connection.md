@@ -5,7 +5,7 @@ author: "Themanmakerx"
 saved: 2026-12-19
 ---
 
-Categories: [[Attraction and Psychology]] [[Dating]] [[Psychological Insights]]
+Categories: [[Attraction and Psychology]] [[Dating]] [[Behavioral Tactics]]
 
 # The CIA Tactic Creating Stronger Attraction and Connection
 

@@ -5,7 +5,7 @@ author: "Daeglan"
 saved: 2026-12-19
 ---
 
-Categories: [[Habits and Discipline]] [[Psychological Insights]] [[Skills and Hobbies]]
+Categories: [[Habits and Discipline]] [[Skills and Hobbies]] [[Behavioral Tactics]]
 
 # Dangerously Present Habits
 

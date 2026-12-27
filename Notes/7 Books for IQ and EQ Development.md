@@ -5,7 +5,7 @@ author: "edwin.bigbrain"
 saved: 2026-12-09
 ---
 
-Categories: [[Business]] [[Psychological Insights]] [[SelfImprovement General]] [[Communication and Connection]] [[Strategies and Techniques]] [[Self-Reflection and Advice]]
+Categories: [[Business]] [[SelfImprovement General]] [[Communication and Connection]] [[Strategies and Techniques]] [[Self-Reflection and Advice]] [[Cognitive Enhancement]] [[Mindfulness and Awareness]]
 
 # 7 Books for IQ and EQ Development
 

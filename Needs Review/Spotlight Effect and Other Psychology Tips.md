@@ -5,7 +5,7 @@ author: "Book Arise | self-improvement | psychology"
 saved: 2026-11-29
 ---
 
-Categories: [[SocialSkills]] [[Psychological Insights]] [[Self-Reflection and Relationships]]
+Categories: [[SocialSkills]] [[Self-Reflection and Relationships]] [[Mindfulness and Awareness]] [[Psychological Insights General]]
 
 # Spotlight Effect and Other Psychology Tips
 

@@ -5,7 +5,7 @@ author: "Stormii🌪️"
 saved: 2026-11-29
 ---
 
-Categories: [[Psychological Insights]] [[Self-Reflection and Relationships]]
+Categories: [[Self-Reflection and Relationships]] [[Self-Improvement Strategies]] [[Mindfulness and Awareness]]
 
 # Questions for Personal Growth
 

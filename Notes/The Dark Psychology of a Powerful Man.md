@@ -5,7 +5,7 @@ author: "Masculine Mindset 🦍"
 saved: 2026-11-30
 ---
 
-Categories: [[Communication]] [[Psychological Insights]] [[Self-Reflection and Relationships]]
+Categories: [[Communication]] [[Self-Reflection and Relationships]] [[Behavioral Tactics]]
 
 # The Dark Psychology of a Powerful Man
 

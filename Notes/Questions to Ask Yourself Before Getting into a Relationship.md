@@ -5,7 +5,7 @@ author: "wendy studies"
 saved: 2026-12-19
 ---
 
-Categories: [[SelfImprovement General]] [[Psychological Insights]] [[Communication and Connection]] [[Self-Reflection and Advice]]
+Categories: [[SelfImprovement General]] [[Communication and Connection]] [[Self-Reflection and Advice]] [[Relationship Psychology]]
 
 # Questions to Ask Yourself Before Getting into a Relationship
 

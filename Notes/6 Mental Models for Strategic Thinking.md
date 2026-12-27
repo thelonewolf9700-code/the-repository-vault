@@ -5,7 +5,7 @@ author: "Quantum Enigma | Future of AI & Tech"
 saved: 2026-12-09
 ---
 
-Categories: [[AI]] [[Psychological Insights]] [[Philosophy]] [[Critical Thinking]] [[Decision Making]] [[Strategies and Techniques]]
+Categories: [[AI]] [[Philosophy]] [[Critical Thinking]] [[Decision Making]] [[Strategies and Techniques]] [[Cognitive Enhancement]]
 
 # 6 Mental Models for Strategic Thinking
 

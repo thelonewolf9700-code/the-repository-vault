@@ -5,7 +5,7 @@ author: "Matt Petrella"
 saved: 2026-12-19
 ---
 
-Categories: [[Psychological Insights]] [[Critical Thinking]]
+Categories: [[Critical Thinking]] [[Cognitive Enhancement]]
 
 # Five Archetypes of Genius
 

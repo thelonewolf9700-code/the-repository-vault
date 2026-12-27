@@ -5,7 +5,7 @@ author: "Tom Ashman"
 saved: 2026-11-30
 ---
 
-Categories: [[Health]] [[SelfImprovement General]] [[Psychological Insights]]
+Categories: [[Health]] [[SelfImprovement General]] [[Cognitive Enhancement]]
 
 # How Activities Affect Testosterone Levels
 

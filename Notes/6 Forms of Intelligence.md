@@ -5,7 +5,7 @@ author: "Quantum Enigma | Future of AI & Tech"
 saved: 2026-11-30
 ---
 
-Categories: [[Philosophy]] [[Psychological Insights]] [[Communication and Intelligence]]
+Categories: [[Philosophy]] [[Communication and Intelligence]] [[Cognitive Enhancement]]
 
 # 6 Forms of Intelligence
 

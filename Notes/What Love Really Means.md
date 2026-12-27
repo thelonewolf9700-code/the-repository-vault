@@ -5,7 +5,7 @@ author: "Johnny Persón"
 saved: 2026-11-30
 ---
 
-Categories: [[Psychological Insights]] [[Communication and Connection (Relationships)]]
+Categories: [[Communication and Connection (Relationships)]] [[Relationship Psychology]]
 
 # What Love Really Means
 

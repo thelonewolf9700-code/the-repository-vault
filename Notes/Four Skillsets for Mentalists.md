@@ -5,7 +5,7 @@ author: "CUEVA"
 saved: 2026-11-30
 ---
 
-Categories: [[Communication]] [[Psychological Insights]] [[Neuroscience and Psychology]]
+Categories: [[Communication]] [[Neuroscience and Psychology]] [[Cognitive Enhancement]]
 
 # Four Skillsets for Mentalists
 

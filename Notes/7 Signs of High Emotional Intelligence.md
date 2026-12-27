@@ -5,7 +5,7 @@ author: "Michael Vargas | Masters in Clinical Psychology"
 saved: 2026-11-30
 ---
 
-Categories: [[SocialSkills]] [[Psychological Insights]] [[Communication and Intelligence]]
+Categories: [[SocialSkills]] [[Communication and Intelligence]] [[Mindfulness and Awareness]]
 
 # 7 Signs of High Emotional Intelligence
 

@@ -5,7 +5,7 @@ author: "MindPredator🕷️"
 saved: 2026-12-27
 ---
 
-Categories: [[Psychological Insights]] [[Self-Reflection and Advice]] [[Habits and Discipline]]
+Categories: [[Self-Reflection and Advice]] [[Habits and Discipline]] [[Mindfulness and Awareness]]
 
 # Exercises for Regaining Mind Control
 

@@ -5,7 +5,7 @@ author: "ADVICE FROM CEOs"
 saved: 2026-11-29
 ---
 
-Categories: [[Psychological Insights]] [[Strategies and Techniques]]
+Categories: [[Strategies and Techniques]] [[Business Applications]]
 
 # CEO Brain Change
 

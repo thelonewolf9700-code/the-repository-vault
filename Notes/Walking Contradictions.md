@@ -5,7 +5,7 @@ author: "Martin Wang | Content Strategy 📈"
 saved: 2026-11-30
 ---
 
-Categories: [[Philosophy]] [[Psychological Insights]] [[Skills and Hobbies]]
+Categories: [[Philosophy]] [[Skills and Hobbies]] [[Self-Improvement Strategies]]
 
 # Walking Contradictions
 

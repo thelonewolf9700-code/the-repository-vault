@@ -5,7 +5,7 @@ author: "Ramon Antonio S. Bonoan"
 saved: 2026-12-09
 ---
 
-Categories: [[Psychological Insights]] [[Health]] [[Skills and Hobbies]]
+Categories: [[Health]] [[Skills and Hobbies]] [[Cognitive Enhancement]]
 
 # Hobbies That Protect Your Brain from Aging
 

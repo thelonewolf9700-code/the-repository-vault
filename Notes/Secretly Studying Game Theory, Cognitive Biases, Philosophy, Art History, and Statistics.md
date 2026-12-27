@@ -5,7 +5,7 @@ author: "Passionate Income"
 saved: 2026-11-29
 ---
 
-Categories: [[Philosophy]] [[Art]] [[Math]] [[Science]] [[Psychological Insights]] [[Specialized Knowledge]]
+Categories: [[Philosophy]] [[Art]] [[Math]] [[Science]] [[Specialized Knowledge]] [[Cognitive Enhancement]]
 
 # Secretly Studying Game Theory, Cognitive Biases, Philosophy, Art History, and Statistics
 

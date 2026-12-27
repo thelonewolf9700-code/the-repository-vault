@@ -15,3 +15,4 @@ type: category
 - [[How to Be a 10 out of 10 Man]]
 - [[Founder Thinking]]
 - [[8 Subjects Multimillionaires' Kids Study As Soon As They Learn To Read]]
+- [[5 Highest ROI Hobbies to Start in Your 20s]]

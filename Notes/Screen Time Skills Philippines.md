@@ -5,7 +5,7 @@ author: "Ramon Antonio S. Bonoan"
 saved: 2026-12-09
 ---
 
-Categories: [[Business]] [[Psychological Insights]] [[SelfImprovement General]] [[Technology]] [[Skills and Hobbies]]
+Categories: [[Business]] [[SelfImprovement General]] [[Technology]] [[Skills and Hobbies]] [[Psychological Insights General]]
 
 # Screen Time Skills Philippines
 

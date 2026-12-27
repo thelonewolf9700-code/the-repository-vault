@@ -1,0 +1,13 @@
+---
+type: category
+---
+
+Parent: [[Psychological Insights]]
+
+# Relationship Psychology
+
+## Notes
+- [[10 Important Questions for Self-Reflection Before Getting into a Relationship]]
+- [[Patterns of Genuine Connection]]
+- [[What Love Really Means]]
+- [[Questions to Ask Yourself Before Getting into a Relationship]]

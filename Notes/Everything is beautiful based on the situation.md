@@ -5,7 +5,7 @@ author: "b4zzur"
 saved: 2026-11-29
 ---
 
-Categories: [[Philosophy]] [[Psychological Insights]]
+Categories: [[Philosophy]] [[Mindfulness and Awareness]]
 
 # Everything is beautiful based on the situation
 

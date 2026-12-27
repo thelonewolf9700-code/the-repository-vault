@@ -5,7 +5,7 @@ author: "Jordan Oelrich"
 saved: 2026-12-27
 ---
 
-Categories: [[SelfImprovement General]] [[Psychological Insights]] [[Habits and Discipline]] [[Self-Reflection and Advice]]
+Categories: [[SelfImprovement General]] [[Habits and Discipline]] [[Self-Reflection and Advice]] [[Self-Improvement Strategies]]
 
 # Guided Journaling Exercises
 

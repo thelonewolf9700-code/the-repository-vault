@@ -5,7 +5,7 @@ author: "Men Savings"
 saved: 2026-11-30
 ---
 
-Categories: [[Psychological Insights]] [[SelfImprovement General]] [[Skills and Hobbies]]
+Categories: [[SelfImprovement General]] [[Skills and Hobbies]] [[Cognitive Enhancement]]
 
 # 5 Bizarre Habits to Challenge Your Brain
 

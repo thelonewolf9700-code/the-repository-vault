@@ -5,7 +5,7 @@ author: "Bryan Liu"
 saved: 2026-11-30
 ---
 
-Categories: [[SocialSkills]] [[Psychological Insights]]
+Categories: [[SocialSkills]] [[Cognitive Enhancement]]
 
 # How to LARP Being a Genius
 

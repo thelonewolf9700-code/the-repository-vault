@@ -5,7 +5,7 @@ author: "Kendall Pederson"
 saved: 2026-11-30
 ---
 
-Categories: [[Psychological Insights]] [[Self-Reflection and Relationships]]
+Categories: [[Self-Reflection and Relationships]] [[Developmental Psychology]]
 
 # Psychological Signs of Immature People
 

@@ -5,7 +5,7 @@ author: "Sophie Snow"
 saved: 2026-12-09
 ---
 
-Categories: [[Psychological Insights]] [[Attraction and Psychology]]
+Categories: [[Attraction and Psychology]] [[Psychological Insights General]]
 
 # Smelling Good vs Looking Good
 

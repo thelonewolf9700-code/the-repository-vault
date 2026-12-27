@@ -5,7 +5,7 @@ author: "Passionate Income"
 saved: 2026-12-19
 ---
 
-Categories: [[Parenting Styles]] [[Psychological Insights]] [[Education General]]
+Categories: [[Parenting Styles]] [[Education General]] [[Developmental Psychology]]
 
 # Parenting Styles and Child Development
 

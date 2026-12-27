@@ -5,7 +5,7 @@ author: "Ken Alexandar Ishii-Milovanov"
 saved: 2026-11-30
 ---
 
-Categories: [[Psychological Insights]] [[Communication and Connection]] [[SelfImprovement General]] [[SocialSkills]] [[Communication and Connection (Relationships)]]
+Categories: [[Communication and Connection]] [[SelfImprovement General]] [[SocialSkills]] [[Communication and Connection (Relationships)]] [[Relationship Psychology]]
 
 # 7 Questions to Ask in Relationships
 
