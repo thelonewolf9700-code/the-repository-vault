@@ -5,7 +5,7 @@ author: "Paris Constantinou"
 saved: 2026-11-30
 ---
 
-Categories: [[Psychology]] [[SocialSkills]] [[Psychological Insights]]
+Categories: [[SocialSkills]] [[Psychological Insights]] [[Communication and Intelligence]]
 
 # Emotional Control and Decision Making
 

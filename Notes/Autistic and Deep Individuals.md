@@ -5,7 +5,7 @@ author: "Reon"
 saved: 2026-11-29
 ---
 
-Categories: [[Communication]] [[Psychology]] [[Specialized Knowledge]]
+Categories: [[Communication]] [[Specialized Knowledge]] [[Neuroscience and Psychology]]
 
 # Autistic and Deep Individuals
 

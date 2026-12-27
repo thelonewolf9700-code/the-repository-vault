@@ -5,7 +5,7 @@ author: "PsyKee | Psychology | Human Behaviour"
 saved: 2026-11-30
 ---
 
-Categories: [[Psychology]] [[Gender and Relationships]]
+Categories: [[Gender and Relationships]] [[Self-Reflection and Relationships]]
 
 # Traits of a Good Man According to Psychology
 

@@ -5,7 +5,7 @@ author: "erin meryl mcgurk"
 saved: 2026-11-29
 ---
 
-Categories: [[AI]] [[AI Tips]] [[Communication]] [[Psychology]] [[Practical Skills]] [[Innovations and Technologies]]
+Categories: [[AI]] [[AI Tips]] [[Communication]] [[Practical Skills]] [[Innovations and Technologies]] [[Neuroscience and Psychology]]
 
 # Avoiding AI Brain Rot
 

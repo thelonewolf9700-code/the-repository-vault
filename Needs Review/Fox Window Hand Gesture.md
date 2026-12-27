@@ -5,7 +5,7 @@ author: "LuZiwei"
 saved: 2026-12-19
 ---
 
-Categories: [[Magic]] [[Psychology]] [[Communication and Connection]]
+Categories: [[Magic]] [[Communication and Connection]] [[Communication and Intelligence]]
 
 # Fox Window Hand Gesture
 

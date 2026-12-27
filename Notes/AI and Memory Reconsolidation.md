@@ -5,7 +5,7 @@ author: "Evolving AI"
 saved: 2026-11-29
 ---
 
-Categories: [[AI Tips]] [[Psychology]]
+Categories: [[AI Tips]] [[Neuroscience and Psychology]]
 
 # AI and Memory Reconsolidation
 

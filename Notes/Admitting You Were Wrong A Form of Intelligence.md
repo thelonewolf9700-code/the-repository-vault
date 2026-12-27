@@ -5,7 +5,7 @@ author: "Jeff Moore | Mindset & Performance"
 saved: 2026-11-29
 ---
 
-Categories: [[Psychology]]
+Categories: [[Communication and Intelligence]]
 
 # Admitting You Were Wrong A Form of Intelligence
 

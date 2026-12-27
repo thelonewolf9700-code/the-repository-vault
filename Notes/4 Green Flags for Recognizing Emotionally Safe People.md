@@ -5,7 +5,7 @@ author: "Jeffrey Meltzer"
 saved: 2026-11-30
 ---
 
-Categories: [[Psychology]] [[Communication]] [[Communication and Connection (Relationships)]]
+Categories: [[Communication]] [[Communication and Connection (Relationships)]] [[Self-Reflection and Relationships]]
 
 # 4 Green Flags for Recognizing Emotionally Safe People
 

@@ -5,7 +5,7 @@ author: "Signs | Astrology | Fashion |🌙🪐👗"
 saved: 2026-11-29
 ---
 
-Categories: [[Dating]] [[Psychology]] [[Attraction and Psychology]]
+Categories: [[Dating]] [[Attraction and Psychology]] [[Self-Reflection and Relationships]]
 
 # Astrology Signs Love Language
 

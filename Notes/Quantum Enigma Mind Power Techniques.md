@@ -5,7 +5,7 @@ author: "Quantum Enigma | Future of AI & Tech"
 saved: 2026-11-29
 ---
 
-Categories: [[Psychology]] [[Science]] [[Psychological Insights]]
+Categories: [[Science]] [[Psychological Insights]] [[Neuroscience and Psychology]]
 
 # Quantum Enigma Mind Power Techniques
 

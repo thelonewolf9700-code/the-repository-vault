@@ -5,7 +5,7 @@ author: "Balaclava Boy"
 saved: 2026-11-29
 ---
 
-Categories: [[Communication]] [[Psychology]] [[Practical Skills]] [[Skills and Hobbies]]
+Categories: [[Communication]] [[Practical Skills]] [[Skills and Hobbies]] [[Self-Reflection and Relationships]]
 
 # Raising Manners
 

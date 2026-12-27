@@ -5,7 +5,7 @@ author: "Kaley"
 saved: 2026-11-30
 ---
 
-Categories: [[Dating]] [[Psychology]] [[Communication and Connection]] [[Attraction and Psychology]]
+Categories: [[Dating]] [[Communication and Connection]] [[Attraction and Psychology]] [[Self-Reflection and Relationships]]
 
 # Stop Waiting for Your Crush to Wake Up
 

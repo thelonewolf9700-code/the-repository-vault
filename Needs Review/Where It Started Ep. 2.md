@@ -5,7 +5,7 @@ author: "SoftComplexities"
 saved: 2026-11-30
 ---
 
-Categories: [[Psychology]] [[SelfImprovement General]] [[Parenting Styles]]
+Categories: [[SelfImprovement General]] [[Parenting Styles]] [[Self-Reflection and Relationships]]
 
 # Where It Started Ep. 2
 

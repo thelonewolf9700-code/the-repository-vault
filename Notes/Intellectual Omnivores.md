@@ -5,7 +5,7 @@ author: "One Braincell.exe | Mind & Humor"
 saved: 2026-11-30
 ---
 
-Categories: [[Philosophy]] [[Communication]] [[Psychology]]
+Categories: [[Philosophy]] [[Communication]] [[Communication and Intelligence]]
 
 # Intellectual Omnivores
 

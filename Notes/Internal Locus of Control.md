@@ -5,7 +5,7 @@ author: "Daeglan"
 saved: 2026-11-30
 ---
 
-Categories: [[Psychology]] [[Psychological Insights]] [[Strategies and Techniques]]
+Categories: [[Psychological Insights]] [[Strategies and Techniques]] [[Communication and Intelligence]]
 
 # Internal Locus of Control
 

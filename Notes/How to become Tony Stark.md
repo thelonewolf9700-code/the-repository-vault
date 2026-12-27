@@ -5,7 +5,7 @@ author: "Adriana | Self Improvement"
 saved: 2026-11-29
 ---
 
-Categories: [[Psychology]] [[Specialized Knowledge]] [[Aerospace and Engineering]]
+Categories: [[Specialized Knowledge]] [[Aerospace and Engineering]] [[Self-Reflection and Relationships]]
 
 # How to become Tony Stark
 

@@ -5,7 +5,7 @@ author: "Adarsh"
 saved: 2026-11-29
 ---
 
-Categories: [[Psychology]] [[SocialSkills]] [[AI Tips]] [[Art]] [[Communication]] [[Quick Learning Techniques]]
+Categories: [[SocialSkills]] [[AI Tips]] [[Art]] [[Communication]] [[Quick Learning Techniques]] [[Self-Reflection and Relationships]]
 
 # Free Things to Learn in 10 Minutes
 

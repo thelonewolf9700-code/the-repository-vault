@@ -5,7 +5,7 @@ author: "Kealan Green | Business for Introverts"
 saved: 2026-11-30
 ---
 
-Categories: [[Psychology]] [[Business]] [[Psychological Insights]]
+Categories: [[Business]] [[Psychological Insights]] [[Neuroscience and Psychology]]
 
 # 10 Psychology Tactics for Business
 

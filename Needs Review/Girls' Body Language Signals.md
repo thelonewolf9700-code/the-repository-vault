@@ -5,7 +5,7 @@ author: "The Better Way"
 saved: 2026-11-30
 ---
 
-Categories: [[Psychology]] [[SocialSkills]] [[Attraction and Psychology]] [[Relationship Signals]]
+Categories: [[SocialSkills]] [[Attraction and Psychology]] [[Relationship Signals]] [[Self-Reflection and Relationships]]
 
 # Girls' Body Language Signals
 

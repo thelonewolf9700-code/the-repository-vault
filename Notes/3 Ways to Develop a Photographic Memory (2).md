@@ -5,7 +5,7 @@ author: "arhaan"
 saved: 2026-11-30
 ---
 
-Categories: [[Psychology]] [[Habits and Discipline]] [[Practical Skills]]
+Categories: [[Habits and Discipline]] [[Practical Skills]] [[Neuroscience and Psychology]]
 
 # 3 Ways to Develop a Photographic Memory (2)
 

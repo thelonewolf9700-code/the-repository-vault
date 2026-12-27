@@ -5,7 +5,7 @@ author: "QuestionsOvrQuestions"
 saved: 2026-11-30
 ---
 
-Categories: [[Psychology]] [[Psychological Insights]]
+Categories: [[Psychological Insights]] [[Self-Reflection and Relationships]]
 
 # Self-Love Journey
 

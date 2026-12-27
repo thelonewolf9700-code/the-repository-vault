@@ -5,7 +5,7 @@ author: "† Gideon Horner - INNER FREEDOM COACH"
 saved: 2026-11-29
 ---
 
-Categories: [[Psychology]] [[Psychological Insights]]
+Categories: [[Psychological Insights]] [[Neuroscience and Psychology]]
 
 # Belief and Performance
 

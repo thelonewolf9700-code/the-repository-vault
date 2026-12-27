@@ -5,7 +5,7 @@ author: "Metamorphosis 🦋 II Love & Relationships"
 saved: 2026-11-30
 ---
 
-Categories: [[Dating]] [[Psychology]] [[Relationship Signals]]
+Categories: [[Dating]] [[Relationship Signals]] [[Self-Reflection and Relationships]]
 
 # Signs a Man Likes You but Moves Slow
 

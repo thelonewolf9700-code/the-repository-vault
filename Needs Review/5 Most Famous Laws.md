@@ -5,7 +5,7 @@ author: "Alexander Horvath"
 saved: 2026-11-29
 ---
 
-Categories: [[Psychology]] [[Specialized Knowledge]]
+Categories: [[Specialized Knowledge]] [[Communication and Intelligence]]
 
 # 5 Most Famous Laws
 

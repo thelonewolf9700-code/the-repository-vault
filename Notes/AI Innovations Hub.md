@@ -5,7 +5,7 @@ author: "AI Innovations Hub"
 saved: 2026-11-29
 ---
 
-Categories: [[AI Tips]] [[Psychology]] [[Aerospace and Engineering]] [[Innovations and Technologies]]
+Categories: [[AI Tips]] [[Aerospace and Engineering]] [[Innovations and Technologies]] [[Neuroscience and Psychology]]
 
 # AI Innovations Hub
 

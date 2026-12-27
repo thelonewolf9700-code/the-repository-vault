@@ -5,7 +5,7 @@ author: "Karl-Yann Assah"
 saved: 2026-11-30
 ---
 
-Categories: [[Communication]] [[Psychology]] [[SocialSkills]]
+Categories: [[Communication]] [[SocialSkills]] [[Communication and Intelligence]]
 
 # The Four Ps of Engaging Conversations
 

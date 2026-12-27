@@ -5,7 +5,7 @@ author: "Bloxy Bible"
 saved: 2026-11-29
 ---
 
-Categories: [[Bible]] [[Psychology]] [[Communication]]
+Categories: [[Bible]] [[Communication]] [[Self-Reflection and Relationships]]
 
 # The Enemy's Playbook Ephesians 610-18
 

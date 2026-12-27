@@ -5,7 +5,7 @@ author: "Mike"
 saved: 2026-11-29
 ---
 
-Categories: [[Communication]] [[Psychology]] [[Skills and Hobbies]]
+Categories: [[Communication]] [[Skills and Hobbies]] [[Communication and Intelligence]]
 
 # Eye Contact Learning Plan
 

@@ -5,7 +5,7 @@ author: "Adam"
 saved: 2026-11-29
 ---
 
-Categories: [[Psychology]] [[Specialized Knowledge]] [[Practical Skills]]
+Categories: [[Specialized Knowledge]] [[Practical Skills]] [[Neuroscience and Psychology]]
 
 # Neuroscientist Tricks for Memory and Decision Making
 

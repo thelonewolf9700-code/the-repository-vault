@@ -5,7 +5,7 @@ author: "erin meryl mcgurk"
 saved: 2026-11-30
 ---
 
-Categories: [[Psychology]] [[SocialSkills]] [[Skills and Hobbies]]
+Categories: [[SocialSkills]] [[Skills and Hobbies]] [[Communication and Intelligence]]
 
 # The Psychology of Social Chess
 

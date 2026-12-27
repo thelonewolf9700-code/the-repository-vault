@@ -5,7 +5,7 @@ author: "youchoosenext"
 saved: 2026-11-30
 ---
 
-Categories: [[Philosophy]] [[Psychology]] [[DentalHealth]] [[Science]]
+Categories: [[Philosophy]] [[DentalHealth]] [[Science]] [[Self-Reflection and Relationships]]
 
 # The Eight-Foot Woman Legend
 

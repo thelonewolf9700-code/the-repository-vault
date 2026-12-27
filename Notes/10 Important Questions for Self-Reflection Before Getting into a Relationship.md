@@ -5,7 +5,7 @@ author: "wendy studies"
 saved: 2026-11-30
 ---
 
-Categories: [[Psychology]] [[Psychological Insights]] [[Self-Reflection and Advice]]
+Categories: [[Psychological Insights]] [[Self-Reflection and Advice]] [[Self-Reflection and Relationships]]
 
 # 10 Important Questions for Self-Reflection Before Getting into a Relationship
 

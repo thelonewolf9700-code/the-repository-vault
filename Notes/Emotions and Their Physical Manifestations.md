@@ -5,7 +5,7 @@ author: "Thomas Rudy"
 saved: 2026-11-30
 ---
 
-Categories: [[Psychology]]
+Categories: [[Neuroscience and Psychology]]
 
 # Emotions and Their Physical Manifestations
 

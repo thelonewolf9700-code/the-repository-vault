@@ -5,7 +5,7 @@ author: "🔻"
 saved: 2026-11-29
 ---
 
-Categories: [[Psychology]]
+Categories: [[Neuroscience and Psychology]]
 
 # PSYCHOLOGICAL LAWS THAT EXPLAIN PEOPLE
 

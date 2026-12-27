@@ -5,7 +5,7 @@ author: "PsyKee | Psychology | Human Behaviour"
 saved: 2026-11-30
 ---
 
-Categories: [[Psychology]] [[Attraction and Psychology]]
+Categories: [[Attraction and Psychology]] [[Self-Reflection and Relationships]]
 
 # Psychology of Men Who Never Chase Women
 

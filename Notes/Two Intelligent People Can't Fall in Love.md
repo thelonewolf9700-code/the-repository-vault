@@ -5,7 +5,7 @@ author: "Hashem Al-Ghaili"
 saved: 2026-11-29
 ---
 
-Categories: [[Psychology]] [[Gender and Relationships]]
+Categories: [[Gender and Relationships]] [[Communication and Intelligence]]
 
 # Two Intelligent People Can't Fall in Love
 

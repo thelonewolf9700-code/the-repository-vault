@@ -5,7 +5,7 @@ author: "FUWA"
 saved: 2026-11-30
 ---
 
-Categories: [[Dating]] [[Psychology]] [[SocialSkills]]
+Categories: [[Dating]] [[SocialSkills]] [[Self-Reflection and Relationships]]
 
 # Ranking Attractive but Intimidating Signs in Dating
 

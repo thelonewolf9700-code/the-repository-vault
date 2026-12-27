@@ -1,0 +1,21 @@
+---
+type: category
+---
+
+Parent: [[Psychology]]
+
+# Communication and Intelligence
+
+## Notes
+- [[The Four Ps of Engaging Conversations]]
+- [[6 Forms of Intelligence]]
+- [[Admitting You Were Wrong A Form of Intelligence]]
+- [[7 Signs of High Emotional Intelligence]]
+- [[Eye Contact Learning Plan]]
+- [[The Psychology of Social Chess]]
+- [[10 Ways to Increase Your Fluid Intelligence]]
+- [[10 Habits to Become Disgustingly Intelligent]]
+- [[Two Intelligent People Can't Fall in Love]]
+- [[Internal Locus of Control]]
+- [[Emotional Control and Decision Making]]
+- [[Intellectual Omnivores]]

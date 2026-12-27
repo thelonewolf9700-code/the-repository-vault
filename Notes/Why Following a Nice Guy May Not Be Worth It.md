@@ -5,7 +5,7 @@ author: "Paget Kagy | Quantum Queen"
 saved: 2026-11-30
 ---
 
-Categories: [[Psychology]] [[Communication and Connection]] [[Attraction and Psychology]]
+Categories: [[Communication and Connection]] [[Attraction and Psychology]] [[Self-Reflection and Relationships]]
 
 # Why Following a Nice Guy May Not Be Worth It
 

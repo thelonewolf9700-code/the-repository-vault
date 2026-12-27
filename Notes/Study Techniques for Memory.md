@@ -5,7 +5,7 @@ author: "Kate • Neuroscience"
 saved: 2026-11-29
 ---
 
-Categories: [[Psychology]] [[Science]] [[Practical Skills]]
+Categories: [[Science]] [[Practical Skills]] [[Neuroscience and Psychology]]
 
 # Study Techniques for Memory
 

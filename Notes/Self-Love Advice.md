@@ -5,7 +5,7 @@ author: "Stormii🌪️"
 saved: 2026-11-29
 ---
 
-Categories: [[Psychology]] [[Psychological Insights]]
+Categories: [[Psychological Insights]] [[Self-Reflection and Relationships]]
 
 # Self-Love Advice
 

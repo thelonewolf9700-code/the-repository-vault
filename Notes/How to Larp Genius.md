@@ -5,7 +5,7 @@ author: "Daeglan"
 saved: 2026-11-29
 ---
 
-Categories: [[Psychology]] [[Practical Skills]] [[Skills and Hobbies]]
+Categories: [[Practical Skills]] [[Skills and Hobbies]] [[Self-Reflection and Relationships]]
 
 # How to Larp Genius
 

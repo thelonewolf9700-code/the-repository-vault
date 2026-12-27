@@ -5,7 +5,7 @@ author: "Matt Bitter"
 saved: 2026-11-29
 ---
 
-Categories: [[Psychology]] [[Strategies and Techniques]]
+Categories: [[Strategies and Techniques]] [[Neuroscience and Psychology]]
 
 # Neuroscience for Productivity Protocol
 
