@@ -18,3 +18,4 @@ type: category
 - [[Build a Cyberdeck to Learn Engineering]]
 - [[50 Passion Project Ideas for Aerospace Engineering]]
 - [[20 Secret, Mind-Blowing Websites You Should Explore]]
+- [[Specific Skills and Hobbies]]

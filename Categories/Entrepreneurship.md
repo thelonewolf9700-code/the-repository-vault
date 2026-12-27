@@ -19,3 +19,4 @@ type: category
 - [[5 Websites That Feel So Illegal]]
 - [[Building a Productive System]]
 - [[Toxic Behaviors of Successful CEOs]]
+- [[The Laspa Ambitious to Entrepreneur Arc]]
