@@ -5,7 +5,7 @@ author: "soocrunchy"
 saved: 2026-12-27
 ---
 
-Categories: [[Exercise]] [[Health]] [[SelfImprovement General]] [[Skills and Hobbies]]
+Categories: [[Exercise]] [[Health]] [[Skills and Hobbies]] [[PersonalDevelopment]]
 
 # 11 Signs You're Genetically Made to Be a Fighter
 

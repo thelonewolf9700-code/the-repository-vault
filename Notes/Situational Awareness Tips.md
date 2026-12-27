@@ -5,7 +5,7 @@ author: "Scientist Professor"
 saved: 2026-11-30
 ---
 
-Categories: [[Safety]] [[SelfImprovement General]] [[Mindfulness and Awareness]]
+Categories: [[Safety]] [[Mindfulness and Awareness]] [[MindfulnessAndMeditation]]
 
 # Situational Awareness Tips
 

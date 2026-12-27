@@ -5,7 +5,7 @@ author: "Brian Haggerty | CLASS Academy"
 saved: 2026-12-27
 ---
 
-Categories: [[Gender and Relationships]] [[SelfImprovement General]] [[Self-Reflection and Advice]]
+Categories: [[Gender and Relationships]] [[Self-Reflection and Advice]] [[PersonalDevelopment]] [[RelationshipSkills]]
 
 # Real Masculinity and Femininity
 

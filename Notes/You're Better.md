@@ -5,7 +5,7 @@ author: "𝗝𝗣"
 saved: 2026-11-30
 ---
 
-Categories: [[SelfImprovement General]] [[Motivation]] [[Success and Resilience]]
+Categories: [[Motivation]] [[Success and Resilience]] [[PersonalDevelopment]]
 
 # You're Better
 

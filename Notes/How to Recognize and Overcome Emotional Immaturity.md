@@ -5,7 +5,7 @@ author: "Bryan Low"
 saved: 2026-11-30
 ---
 
-Categories: [[SelfImprovement General]] [[Communication and Connection]] [[Self-Reflection and Advice]] [[Mindfulness and Awareness]]
+Categories: [[Communication and Connection]] [[Self-Reflection and Advice]] [[Mindfulness and Awareness]] [[PersonalDevelopment]]
 
 # How to Recognize and Overcome Emotional Immaturity
 

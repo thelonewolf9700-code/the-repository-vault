@@ -5,7 +5,7 @@ author: "Shuffle Flow Studio | Online Shuffle Tutorials + Classes"
 saved: 2026-12-27
 ---
 
-Categories: [[Skills and Hobbies]] [[Education General]] [[Personal Growth Strategies]] [[SelfImprovement General]] [[DIYProjects]] [[Entertainment]]
+Categories: [[Skills and Hobbies]] [[Education General]] [[Personal Growth Strategies]] [[DIYProjects]] [[Entertainment]] [[HealthAndFitness]]
 
 # Beginner Shuffle Dance Classes
 

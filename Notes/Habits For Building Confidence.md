@@ -5,7 +5,7 @@ author: "Nick | Study • Habits • Self Growth"
 saved: 2026-11-30
 ---
 
-Categories: [[SelfImprovement General]] [[Communication]] [[Confidence Building]]
+Categories: [[Communication]] [[Confidence Building]] [[PersonalDevelopment]]
 
 # Habits For Building Confidence
 

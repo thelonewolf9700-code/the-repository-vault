@@ -44,3 +44,4 @@ type: category
 - [[6 Conversation Hacks]]
 - [[How To Become Dangerously Articulate]]
 - [[Charisma Styles for Humor]]
+- [[10 Tiny Habits for Better Communication]]

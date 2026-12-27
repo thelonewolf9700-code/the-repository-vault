@@ -5,7 +5,7 @@ author: "Sean Fanning | Men’s Fitness & Nutrition Coach"
 saved: 2026-11-30
 ---
 
-Categories: [[SelfImprovement General]] [[Health]] [[Personal Growth Strategies]]
+Categories: [[Health]] [[Personal Growth Strategies]] [[PersonalDevelopment]]
 
 # Older Expectations for Kids
 

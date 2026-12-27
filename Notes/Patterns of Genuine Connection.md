@@ -5,7 +5,7 @@ author: "Warpaint Journal"
 saved: 2026-12-09
 ---
 
-Categories: [[Communication and Connection]] [[SelfImprovement General]] [[Communication and Connection (Relationships)]] [[Relationship Psychology]]
+Categories: [[Communication and Connection]] [[Communication and Connection (Relationships)]] [[Relationship Psychology]] [[RelationshipSkills]]
 
 # Patterns of Genuine Connection
 

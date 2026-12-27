@@ -5,7 +5,7 @@ author: "Chase Enloe, CFA"
 saved: 2026-12-27
 ---
 
-Categories: [[SelfImprovement General]] [[CareerAdvice]] [[Communication and Connection]] [[Self-Reflection and Relationships]]
+Categories: [[CareerAdvice]] [[Communication and Connection]] [[Self-Reflection and Relationships]] [[PersonalDevelopment]] [[CareerSuccess]]
 
 # 10 Skills of a Magnetic Man in Finance
 

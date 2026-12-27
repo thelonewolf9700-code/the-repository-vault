@@ -5,7 +5,7 @@ author: "Mr. Fine"
 saved: 2026-11-30
 ---
 
-Categories: [[Exercise]] [[SelfImprovement General]] [[Strategies and Techniques]]
+Categories: [[Exercise]] [[Strategies and Techniques]] [[HealthAndFitness]]
 
 # Correct Desk Posture and Stretching
 

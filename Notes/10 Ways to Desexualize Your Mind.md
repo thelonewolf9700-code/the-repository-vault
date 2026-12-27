@@ -5,7 +5,7 @@ author: "Calebe Furlanetto | Biblical Discipline"
 saved: 2026-11-30
 ---
 
-Categories: [[Bible]] [[Spirituality]] [[SelfImprovement General]]
+Categories: [[Bible]] [[Spirituality]] [[PersonalDevelopment]]
 
 # 10 Ways to Desexualize Your Mind
 

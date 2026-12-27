@@ -5,7 +5,7 @@ author: "naomi.aroca_"
 saved: 2026-12-27
 ---
 
-Categories: [[Memory Techniques]] [[Cognitive Enhancement]] [[Education General]] [[Personal Growth Strategies]] [[SelfImprovement General]] [[Philosophical Insights]]
+Categories: [[Memory Techniques]] [[Cognitive Enhancement]] [[Education General]] [[Personal Growth Strategies]] [[Philosophical Insights]] [[CognitiveEnhancement]]
 
 # Memory Palate Techniques
 

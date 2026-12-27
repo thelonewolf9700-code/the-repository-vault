@@ -5,7 +5,7 @@ author: "Kartikey choudhary | Sports creator"
 saved: 2026-11-30
 ---
 
-Categories: [[Exercise]] [[SelfImprovement General]]
+Categories: [[Exercise]] [[HealthAndFitness]]
 
 # 7 Badminton Drills You Can Do At Home
 

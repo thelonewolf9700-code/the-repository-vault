@@ -5,7 +5,7 @@ author: "Denis Averbukh"
 saved: 2026-11-30
 ---
 
-Categories: [[MusicTheory]] [[SelfImprovement General]] [[Skills and Hobbies]]
+Categories: [[MusicTheory]] [[Skills and Hobbies]] [[EducationAndLearning]]
 
 # How to Become an Excellent Piano Player
 

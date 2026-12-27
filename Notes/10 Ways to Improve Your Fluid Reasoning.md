@@ -5,7 +5,7 @@ author: "found_focused"
 saved: 2026-12-27
 ---
 
-Categories: [[Critical Thinking]] [[Education General]] [[Neuroscience and Psychology]] [[SelfImprovement General]] [[Strategies and Techniques]]
+Categories: [[Critical Thinking]] [[Education General]] [[Neuroscience and Psychology]] [[Strategies and Techniques]] [[CognitiveEnhancement]]
 
 # 10 Ways to Improve Your Fluid Reasoning
 

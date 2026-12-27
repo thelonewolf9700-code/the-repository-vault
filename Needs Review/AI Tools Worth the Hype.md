@@ -5,7 +5,7 @@ author: "Aashish Pahwa"
 saved: 2026-12-27
 ---
 
-Categories: [[AI]] [[AI Tips]] [[Productivity Practices]] [[SelfImprovement General]] [[Philosophical Insights]] [[Success and Resilience]]
+Categories: [[AI]] [[AI Tips]] [[Productivity Practices]] [[Philosophical Insights]] [[Success and Resilience]] [[EducationAndLearning]]
 
 # AI Tools Worth the Hype
 

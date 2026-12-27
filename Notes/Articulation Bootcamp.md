@@ -5,7 +5,7 @@ author: "Mona"
 saved: 2026-12-19
 ---
 
-Categories: [[Communication]] [[Communication and Connection]] [[SelfImprovement General]] [[Practical Skills]] [[Skills and Hobbies]]
+Categories: [[Communication]] [[Communication and Connection]] [[Practical Skills]] [[Skills and Hobbies]] [[EducationAndLearning]]
 
 # Articulation Bootcamp
 

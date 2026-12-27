@@ -5,7 +5,7 @@ author: "Marcus Reed"
 saved: 2026-12-19
 ---
 
-Categories: [[Books]] [[Philosophy]] [[SelfImprovement General]]
+Categories: [[Books]] [[Philosophy]] [[PersonalDevelopment]]
 
 # Notes on Maladaptation
 

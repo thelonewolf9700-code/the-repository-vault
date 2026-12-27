@@ -5,7 +5,7 @@ author: "Jun Yuh | Personal Branding & Content Strategy"
 saved: 2026-11-30
 ---
 
-Categories: [[SelfImprovement General]] [[Communication and Connection]] [[Entrepreneurship]] [[Developmental Psychology]]
+Categories: [[Communication and Connection]] [[Entrepreneurship]] [[Developmental Psychology]] [[PersonalDevelopment]]
 
 # The Starting Five Personality Types
 

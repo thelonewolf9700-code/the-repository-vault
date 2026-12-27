@@ -5,7 +5,7 @@ author: "wendy studies"
 saved: 2026-12-19
 ---
 
-Categories: [[SelfImprovement General]] [[Specialized Knowledge]] [[Skills and Hobbies]] [[Habits for Success]]
+Categories: [[Specialized Knowledge]] [[Skills and Hobbies]] [[Habits for Success]] [[PersonalDevelopment]]
 
 # Addictions to Quit for College Success
 

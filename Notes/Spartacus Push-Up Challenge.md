@@ -5,7 +5,7 @@ author: "J C Latham"
 saved: 2026-11-30
 ---
 
-Categories: [[Exercise]] [[Calisthenics]] [[SelfImprovement General]]
+Categories: [[Exercise]] [[Calisthenics]] [[HealthAndFitness]]
 
 # Spartacus Push-Up Challenge
 

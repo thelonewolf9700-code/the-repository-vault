@@ -17,3 +17,4 @@ type: category
 - [[5 Websites That Feel So Illegal]]
 - [[3 Signs You’re More Intelligent Than Your Friends]]
 - [[Studying Tips]]
+- [[Freebuff and Claude Code]]

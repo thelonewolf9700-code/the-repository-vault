@@ -5,7 +5,7 @@ author: "Passionate Income"
 saved: 2026-12-27
 ---
 
-Categories: [[Education General]] [[Philosophy]] [[SelfImprovement General]] [[Entrepreneurship]] [[Communication and Intelligence]] [[Self-Reflection and Advice]]
+Categories: [[Education General]] [[Philosophy]] [[Entrepreneurship]] [[Communication and Intelligence]] [[Self-Reflection and Advice]] [[EducationAndLearning]]
 
 # 8 Subjects Multimillionaires' Kids Study As Soon As They Learn To Read
 

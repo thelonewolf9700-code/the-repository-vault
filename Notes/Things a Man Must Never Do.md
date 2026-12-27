@@ -5,7 +5,7 @@ author: "Mindset | Power | Discipline"
 saved: 2026-11-30
 ---
 
-Categories: [[Philosophy]] [[SelfImprovement General]] [[Self-Reflection and Advice]]
+Categories: [[Philosophy]] [[Self-Reflection and Advice]] [[PersonalDevelopment]]
 
 # Things a Man Must Never Do
 

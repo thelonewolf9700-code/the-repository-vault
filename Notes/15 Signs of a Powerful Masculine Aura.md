@@ -5,7 +5,7 @@ author: "Stef Vervaet I Dating for High-Performers"
 saved: 2026-12-19
 ---
 
-Categories: [[Dating]] [[SelfImprovement General]] [[Attraction and Psychology]]
+Categories: [[Dating]] [[Attraction and Psychology]] [[PersonalDevelopment]]
 
 # 15 Signs of a Powerful Masculine Aura
 

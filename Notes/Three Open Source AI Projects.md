@@ -5,7 +5,7 @@ author: "Cracked AI"
 saved: 2026-12-19
 ---
 
-Categories: [[AI]] [[AI Tips]] [[Technology]] [[Safety]] [[Philosophy]] [[SelfImprovement General]]
+Categories: [[AI]] [[AI Tips]] [[Technology]] [[Safety]] [[Philosophy]] [[EducationAndLearning]]
 
 # Three Open Source AI Projects
 

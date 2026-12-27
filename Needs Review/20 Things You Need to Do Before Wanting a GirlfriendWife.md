@@ -5,7 +5,7 @@ author: "Xenthoughts™"
 saved: 2026-12-19
 ---
 
-Categories: [[SelfImprovement General]] [[Motivation]] [[Attraction and Psychology]] [[Relationship Signals]]
+Categories: [[Motivation]] [[Attraction and Psychology]] [[Relationship Signals]] [[RelationshipSkills]]
 
 # 20 Things You Need to Do Before Wanting a GirlfriendWife
 

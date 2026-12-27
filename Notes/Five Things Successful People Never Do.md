@@ -5,7 +5,7 @@ author: "NATALIE DRAGT"
 saved: 2026-12-19
 ---
 
-Categories: [[Business]] [[Entrepreneurship]] [[Motivation]] [[SelfImprovement General]] [[Decision Making]]
+Categories: [[Business]] [[Entrepreneurship]] [[Motivation]] [[Decision Making]] [[CareerSuccess]]
 
 # Five Things Successful People Never Do
 

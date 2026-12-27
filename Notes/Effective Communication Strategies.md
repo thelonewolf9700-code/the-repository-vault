@@ -5,7 +5,7 @@ author: "Nick | Study • Habits • Self Growth"
 saved: 2026-12-27
 ---
 
-Categories: [[Communication and Connection]] [[SelfImprovement General]] [[SocialSkills]]
+Categories: [[Communication and Connection]] [[SocialSkills]] [[PersonalDevelopment]]
 
 # Effective Communication Strategies
 

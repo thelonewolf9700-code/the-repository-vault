@@ -5,7 +5,7 @@ author: "naomi.aroca_"
 saved: 2026-12-27
 ---
 
-Categories: [[SelfImprovement General]] [[Quick Learning Techniques]] [[Books]] [[Practical Skills]] [[Entrepreneurship]] [[Critical Thinking]]
+Categories: [[Quick Learning Techniques]] [[Books]] [[Practical Skills]] [[Entrepreneurship]] [[Critical Thinking]] [[PersonalDevelopment]]
 
 # How to Be a 10 out of 10 Man
 

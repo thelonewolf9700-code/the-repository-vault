@@ -5,7 +5,7 @@ author: "Opportunity Orbit"
 saved: 2026-12-27
 ---
 
-Categories: [[Education General]] [[Higher Education Strategies]] [[PlacementPreparation]] [[SelfImprovement General]] [[Self-Reflection and Advice]] [[Success and Resilience]]
+Categories: [[Education General]] [[Higher Education Strategies]] [[PlacementPreparation]] [[Self-Reflection and Advice]] [[Success and Resilience]] [[EducationAndLearning]]
 
 # Opportunities for STEM Majors
 

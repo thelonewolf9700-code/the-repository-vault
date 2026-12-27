@@ -5,7 +5,7 @@ author: "Dan Zakaria | Identity Coach"
 saved: 2026-12-19
 ---
 
-Categories: [[Books]] [[SelfImprovement General]] [[Motivation]] [[Self-Reflection and Relationships]] [[Personal Growth Strategies]]
+Categories: [[Books]] [[Motivation]] [[Self-Reflection and Relationships]] [[Personal Growth Strategies]] [[PersonalDevelopment]]
 
 # 7 Books for 7 Different Problems in Your Life
 

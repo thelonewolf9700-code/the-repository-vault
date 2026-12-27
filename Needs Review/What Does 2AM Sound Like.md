@@ -5,7 +5,7 @@ author: "FR Music | Music Marketing"
 saved: 2026-11-29
 ---
 
-Categories: [[SelfImprovement General]]
+Categories: [[MindfulnessAndMeditation]]
 
 # What Does 2AM Sound Like
 

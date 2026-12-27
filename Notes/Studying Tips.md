@@ -5,7 +5,7 @@ author: "Proof By Grant"
 saved: 2026-12-27
 ---
 
-Categories: [[Education General]] [[PlacementPreparation]] [[SelfImprovement General]] [[Productivity Practices]] [[AI Tips]]
+Categories: [[Education General]] [[PlacementPreparation]] [[Productivity Practices]] [[AI Tips]] [[EducationAndLearning]]
 
 # Studying Tips
 

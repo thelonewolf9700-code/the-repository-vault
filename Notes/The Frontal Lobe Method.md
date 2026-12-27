@@ -5,7 +5,7 @@ author: "edwin.bigbrain"
 saved: 2026-12-27
 ---
 
-Categories: [[SelfImprovement General]] [[Self-Reflection and Advice]] [[Cognitive Enhancement]] [[Mental Training]]
+Categories: [[Self-Reflection and Advice]] [[Cognitive Enhancement]] [[Mental Training]] [[CognitiveEnhancement]]
 
 # The Frontal Lobe Method
 

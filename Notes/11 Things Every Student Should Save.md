@@ -5,7 +5,7 @@ author: "Tom joris Vorselen - the study coach 🇳🇱/🇬🇧"
 saved: 2026-12-13
 ---
 
-Categories: [[SelfImprovement General]] [[Specialized Knowledge]] [[Skills and Hobbies]] [[Developmental Psychology]] [[Productivity Practices]]
+Categories: [[Specialized Knowledge]] [[Skills and Hobbies]] [[Developmental Psychology]] [[Productivity Practices]] [[EducationAndLearning]]
 
 # 11 Things Every Student Should Save
 

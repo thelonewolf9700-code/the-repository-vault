@@ -5,7 +5,7 @@ author: "found_focused"
 saved: 2026-12-19
 ---
 
-Categories: [[Education General]] [[Critical Thinking]] [[SelfImprovement General]] [[Cognitive Enhancement]] [[Mental Training]]
+Categories: [[Education General]] [[Critical Thinking]] [[Cognitive Enhancement]] [[Mental Training]] [[CognitiveEnhancement]]
 
 # 10 Ways to Improve Cognitive Efficiency
 

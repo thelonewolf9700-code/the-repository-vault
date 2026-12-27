@@ -5,7 +5,7 @@ author: "DEVIN PHYSIQUE"
 saved: 2026-11-30
 ---
 
-Categories: [[Dating]] [[Communication and Connection]] [[SelfImprovement General]]
+Categories: [[Dating]] [[Communication and Connection]] [[RelationshipSkills]]
 
 # 20 Power Questions to Connect with a Woman
 

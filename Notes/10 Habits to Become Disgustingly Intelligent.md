@@ -5,7 +5,7 @@ author: "Mindset • Psychology • Luxury 🕊️"
 saved: 2026-12-19
 ---
 
-Categories: [[Critical Thinking]] [[SelfImprovement General]] [[Skills and Hobbies]] [[Education General]] [[Communication and Intelligence]] [[Personal Growth Strategies]]
+Categories: [[Critical Thinking]] [[Skills and Hobbies]] [[Education General]] [[Communication and Intelligence]] [[Personal Growth Strategies]] [[CognitiveEnhancement]]
 
 # 10 Habits to Become Disgustingly Intelligent
 

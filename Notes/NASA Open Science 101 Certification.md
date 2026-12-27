@@ -5,7 +5,7 @@ author: "Amol Patil"
 saved: 2026-12-27
 ---
 
-Categories: [[Education General]] [[Higher Education Strategies]] [[NASA]] [[CareerAdvice]] [[SelfImprovement General]] [[Educational Strategies]]
+Categories: [[Education General]] [[Higher Education Strategies]] [[NASA]] [[CareerAdvice]] [[Educational Strategies]] [[EducationAndLearning]]
 
 # NASA Open Science 101 Certification
 

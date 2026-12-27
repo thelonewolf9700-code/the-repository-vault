@@ -5,7 +5,7 @@ author: "Te"
 saved: 2026-11-30
 ---
 
-Categories: [[Dating]] [[SelfImprovement General]] [[Behavioral Tactics]]
+Categories: [[Dating]] [[Behavioral Tactics]] [[PersonalDevelopment]] [[RelationshipSkills]]
 
 # 10 Ways to Become the Most Attractive Man
 

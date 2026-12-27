@@ -5,7 +5,7 @@ author: "Michael Vargas | Masters in Clinical Psychology"
 saved: 2026-12-19
 ---
 
-Categories: [[Communication]] [[SelfImprovement General]] [[Relationship Psychology]]
+Categories: [[Communication]] [[Relationship Psychology]] [[RelationshipSkills]]
 
 # Mature Communication
 

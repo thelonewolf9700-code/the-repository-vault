@@ -5,7 +5,7 @@ author: "VISHAL VERMA l FITNESS AND MINDSET"
 saved: 2026-12-27
 ---
 
-Categories: [[SelfImprovement General]] [[Dating]] [[Self-Reflection and Relationships]] [[Relationship Psychology]] [[Personal Growth Strategies]] [[Relationship Building]]
+Categories: [[Dating]] [[Self-Reflection and Relationships]] [[Relationship Psychology]] [[Personal Growth Strategies]] [[Relationship Building]] [[RelationshipSkills]]
 
 # 20 Things You Need to Do Before Wanting a Girlfriend (2)
 

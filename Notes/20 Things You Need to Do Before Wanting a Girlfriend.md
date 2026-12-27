@@ -5,7 +5,7 @@ author: "Wock💪🏽"
 saved: 2026-11-30
 ---
 
-Categories: [[SelfImprovement General]] [[Communication]] [[Attraction and Psychology]] [[Habits for Success]]
+Categories: [[Communication]] [[Attraction and Psychology]] [[Habits for Success]] [[RelationshipSkills]]
 
 # 20 Things You Need to Do Before Wanting a Girlfriend
 

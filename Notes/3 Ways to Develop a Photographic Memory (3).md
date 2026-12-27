@@ -5,7 +5,7 @@ author: "arhaan"
 saved: 2026-11-30
 ---
 
-Categories: [[SelfImprovement General]] [[Quick Learning Techniques]] [[Cognitive Enhancement]]
+Categories: [[Quick Learning Techniques]] [[Cognitive Enhancement]] [[CognitiveEnhancement]]
 
 # 3 Ways to Develop a Photographic Memory (3)
 

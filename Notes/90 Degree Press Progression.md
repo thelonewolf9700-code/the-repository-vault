@@ -5,7 +5,7 @@ author: "Sho Davies"
 saved: 2026-11-30
 ---
 
-Categories: [[Calisthenics]] [[Exercise]] [[SelfImprovement General]]
+Categories: [[Calisthenics]] [[Exercise]] [[HealthAndFitness]]
 
 # 90 Degree Press Progression
 
