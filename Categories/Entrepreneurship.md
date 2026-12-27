@@ -22,3 +22,4 @@ type: category
 - [[The Laspa Ambitious to Entrepreneur Arc]]
 - [[Charisma Styles for Humor]]
 - [[Dream Business Journey]]
+- [[Daily, Weekly, Monthly & Financial Habits]]

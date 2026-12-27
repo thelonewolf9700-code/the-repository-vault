@@ -9,3 +9,4 @@ Parent: [[Psychological Insights]]
 ## Notes
 - [[10 Psychology Tactics for Business]]
 - [[CEO Brain Change]]
+- [[Daily, Weekly, Monthly & Financial Habits]]
