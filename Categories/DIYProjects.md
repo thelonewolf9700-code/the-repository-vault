@@ -19,3 +19,4 @@ type: category
 - [[50 Passion Project Ideas for Aerospace Engineering]]
 - [[20 Secret, Mind-Blowing Websites You Should Explore]]
 - [[Specific Skills and Hobbies]]
+- [[Turning Old Electronics into Useful Tech]]

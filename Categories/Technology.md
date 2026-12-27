@@ -15,3 +15,4 @@ type: category
 - [[11 Free Resources for Quantitative Finance Students]]
 - [[5 Websites That Feel So Illegal]]
 - [[How to Make a Burner Phone]]
+- [[Turning Old Electronics into Useful Tech]]
