@@ -9,3 +9,4 @@ Parent: [[Habits and Discipline]]
 ## Notes
 - [[Habits For Building Confidence]]
 - [[14 Signs of High Intelligence]]
+- [[The Secret to Appearing Successful]]

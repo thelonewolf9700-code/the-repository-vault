@@ -9,3 +9,4 @@ type: category
 - [[Five Things Successful People Never Do]]
 - [[Mental Models for Clear Thinking]]
 - [[Seven Books for Seven Problems]]
+- [[Specific Cognitive And Behavioral Biases]]
