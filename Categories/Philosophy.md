@@ -25,3 +25,4 @@ type: category
 - [[5 Highest ROI Hobbies to Start in Your 20s]]
 - [[The 6 Japanese Tests for Discipline]]
 - [[Five Chinese Books and Modern Reflections]]
+- [[Becoming Dangerously Educated]]
