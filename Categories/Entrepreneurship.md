@@ -12,3 +12,5 @@ type: category
 - [[Project Quant]]
 - [[5 Hobbies with High Return on Investment]]
 - [[Five Things Successful People Never Do]]
+- [[How to Be a 10 out of 10 Man]]
+- [[Founder Thinking]]

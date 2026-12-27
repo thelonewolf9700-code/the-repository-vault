@@ -24,3 +24,4 @@ type: category
 - [[Full Roadmap to Learn Aerospace Engineering for Free From Zero to Rockets in 90 Days]]
 - [[Build a Cyberdeck to Learn Engineering]]
 - [[50 Passion Project Ideas for Aerospace Engineering]]
+- [[The Highest Leverage Degree]]

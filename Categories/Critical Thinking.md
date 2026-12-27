@@ -11,3 +11,6 @@ type: category
 - [[Essays on Philosophy and Critical Thinking]]
 - [[10 Habits to Become Disgustingly Intelligent]]
 - [[10 Ways to Improve Cognitive Efficiency]]
+- [[How to Be a 10 out of 10 Man]]
+- [[Founder Thinking]]
+- [[The Highest Leverage Degree]]
