@@ -9,3 +9,4 @@ type: category
 - [[Notes on Maladaptation]]
 - [[7 Books for 7 Different Problems in Your Life]]
 - [[How to Be a 10 out of 10 Man]]
+- [[Seven Books for Seven Problems]]

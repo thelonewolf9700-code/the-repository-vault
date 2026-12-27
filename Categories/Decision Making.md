@@ -8,3 +8,4 @@ type: category
 - [[6 Mental Models for Strategic Thinking]]
 - [[Five Things Successful People Never Do]]
 - [[Mental Models for Clear Thinking]]
+- [[Seven Books for Seven Problems]]
