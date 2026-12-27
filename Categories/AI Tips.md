@@ -16,3 +16,4 @@ type: category
 - [[11 Free Resources for Quantitative Finance Students]]
 - [[5 Websites That Feel So Illegal]]
 - [[3 Signs You’re More Intelligent Than Your Friends]]
+- [[Studying Tips]]

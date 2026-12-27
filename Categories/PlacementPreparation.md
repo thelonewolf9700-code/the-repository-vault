@@ -10,3 +10,4 @@ type: category
 - [[Ranking Fall Competitions by Your Actual Odds of Winning]]
 - [[DSAT Study Tips]]
 - [[Rare Activities for MIT and Ivy League Admissions]]
+- [[Studying Tips]]
