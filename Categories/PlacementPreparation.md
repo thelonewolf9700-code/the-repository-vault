@@ -12,3 +12,4 @@ type: category
 - [[Rare Activities for MIT and Ivy League Admissions]]
 - [[Studying Tips]]
 - [[Engineering Tools and Study Aids]]
+- [[MIT Recommended Competitions and Olympiads]]

@@ -25,3 +25,4 @@ type: category
 - [[Most Forbidden Subjects to Learn]]
 - [[3 Signs You’re More Intelligent Than Your Friends]]
 - [[Understanding vs Memorization]]
+- [[Hobbies That Develop Rare Skills]]
