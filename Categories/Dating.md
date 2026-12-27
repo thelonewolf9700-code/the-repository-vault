@@ -33,3 +33,4 @@ type: category
 - [[20 Power Questions to Connect with a Woman]]
 - [[15 Signs of a Powerful Masculine Aura]]
 - [[The CIA Tactic Creating Stronger Attraction and Connection]]
+- [[20 Things Women Wish Men Understood About Dating]]

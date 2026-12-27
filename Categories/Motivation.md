@@ -13,3 +13,4 @@ type: category
 - [[New Routine]]
 - [[10 YouTube Videos That Will Completely Shatter Your Perception of Self]]
 - [[Stop Overthinking Everything at Night]]
+- [[Early Morning & Nightly Discipline]]
