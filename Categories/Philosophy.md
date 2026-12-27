@@ -27,3 +27,4 @@ type: category
 - [[Five Chinese Books and Modern Reflections]]
 - [[Becoming Dangerously Educated]]
 - [[Philosophies to Study]]
+- [[Most Forbidden Subjects to Learn]]

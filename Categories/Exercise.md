@@ -11,3 +11,4 @@
 - [[Guide to Proper Form for Movements]]
 - [[How to Become a Weapon]]
 - [[Top 5 Fitness Practices for Body Control]]
+- [[3 Forbidden Muscles That Slow Your Progress]]

@@ -22,3 +22,4 @@ type: category
 - [[Rare Activities for MIT and Ivy League Admissions]]
 - [[Becoming Dangerously Educated]]
 - [[Weird Traits of Extraordinarily Intelligent People]]
+- [[Most Forbidden Subjects to Learn]]
