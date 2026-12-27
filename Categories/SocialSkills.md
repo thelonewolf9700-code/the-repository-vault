@@ -36,3 +36,4 @@ type: category
 - [[Social Experiments]]
 - [[Charisma Styles for Humor]]
 - [[10 Tiny Habits for Better Communication]]
+- [[Epoxy Eyes Technique]]

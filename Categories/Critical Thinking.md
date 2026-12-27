@@ -26,3 +26,4 @@ type: category
 - [[3 Signs You’re More Intelligent Than Your Friends]]
 - [[Understanding vs Memorization]]
 - [[Hobbies That Develop Rare Skills]]
+- [[Three Underrated Hobbies That Make You Look Smart]]
