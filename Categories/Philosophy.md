@@ -26,3 +26,4 @@ type: category
 - [[The 6 Japanese Tests for Discipline]]
 - [[Five Chinese Books and Modern Reflections]]
 - [[Becoming Dangerously Educated]]
+- [[Philosophies to Study]]
