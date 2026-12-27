@@ -23,3 +23,4 @@ type: category
 - [[10 Philosophies to Study Depending on Where You're Lagging]]
 - [[8 Subjects Multimillionaires' Kids Study As Soon As They Learn To Read]]
 - [[5 Highest ROI Hobbies to Start in Your 20s]]
+- [[The 6 Japanese Tests for Discipline]]
