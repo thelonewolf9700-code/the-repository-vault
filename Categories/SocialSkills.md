@@ -31,3 +31,4 @@ type: category
 - [[6 Conversation Hacks]]
 - [[5 Hobbies with High Return on Investment]]
 - [[Effective Communication Strategies]]
+- [[10 Hobbies You Can Learn in the Next Hour]]

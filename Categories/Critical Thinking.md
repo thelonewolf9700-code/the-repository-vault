@@ -17,3 +17,5 @@ type: category
 - [[10 Ways to Improve Your Fluid Reasoning]]
 - [[Ranking Fall Competitions by Your Actual Odds of Winning]]
 - [[6 Topics You Must Be Educated On]]
+- [[How to Improve Your Deductive Reasoning]]
+- [[Mental Models for Clear Thinking]]
