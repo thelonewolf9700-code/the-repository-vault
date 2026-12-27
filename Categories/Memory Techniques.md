@@ -7,3 +7,4 @@ type: category
 ## Notes
 - [[A Trick for Improving Memory]]
 - [[Active Listening for Instant Retention]]
+- [[Memory Palate Techniques]]
