@@ -14,3 +14,4 @@ type: category
 - [[20 Secret, Mind-Blowing Websites You Should Explore]]
 - [[11 Free Resources for Quantitative Finance Students]]
 - [[5 Websites That Feel So Illegal]]
+- [[How to Make a Burner Phone]]
