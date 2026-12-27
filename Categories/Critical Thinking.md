@@ -24,3 +24,4 @@ type: category
 - [[Weird Traits of Extraordinarily Intelligent People]]
 - [[Most Forbidden Subjects to Learn]]
 - [[3 Signs You’re More Intelligent Than Your Friends]]
+- [[Understanding vs Memorization]]

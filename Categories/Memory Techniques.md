@@ -9,3 +9,4 @@ type: category
 - [[Active Listening for Instant Retention]]
 - [[Memory Palate Techniques]]
 - [[3 Ways to Develop Photographic Memory]]
+- [[Understanding vs Memorization]]

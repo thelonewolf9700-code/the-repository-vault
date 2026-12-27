@@ -14,3 +14,4 @@ type: category
 - [[Secretly Studying Game Theory, Cognitive Biases, Philosophy, Art History, and Statistics]]
 - [[Matrices and Space]]
 - [[Project Quant]]
+- [[A Geometry Trick Using Shoelaces]]

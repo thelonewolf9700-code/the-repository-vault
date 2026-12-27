@@ -27,3 +27,4 @@ type: category
 - [[The Highest Leverage Degree]]
 - [[Specific Type of Engineering Student]]
 - [[Top Engineering Schools]]
+- [[Engineering Tools and Study Aids]]
