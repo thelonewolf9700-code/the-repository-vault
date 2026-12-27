@@ -21,3 +21,4 @@ type: category
 - [[Notes on Maladaptation]]
 - [[Essays on Philosophy and Critical Thinking]]
 - [[10 Philosophies to Study Depending on Where You're Lagging]]
+- [[8 Subjects Multimillionaires' Kids Study As Soon As They Learn To Read]]

@@ -7,3 +7,4 @@ type: category
 ## Notes
 - [[AeroMech Internship Starter Pack]]
 - [[BuildUp SpaceQuest]]
+- [[Free Programs by Major]]

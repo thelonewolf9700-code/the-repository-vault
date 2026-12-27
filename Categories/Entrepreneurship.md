@@ -14,3 +14,4 @@ type: category
 - [[Five Things Successful People Never Do]]
 - [[How to Be a 10 out of 10 Man]]
 - [[Founder Thinking]]
+- [[8 Subjects Multimillionaires' Kids Study As Soon As They Learn To Read]]
